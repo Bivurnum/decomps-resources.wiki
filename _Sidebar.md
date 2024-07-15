@@ -1,5 +1,4 @@
 - [Main Article](https://github.com/Bivurnum/decomps-introduction/wiki/A-Beginners-Guide-to-Hacking-Gen-3-Pok%C3%A9mon-Games-With-Decomps)
-
 - [Introduction](https://github.com/Bivurnum/decomps-introduction/wiki/Introduction)
 - [Games with Decomps](https://github.com/Bivurnum/decomps-introduction/wiki/Games-with-Decomps)
 - [pokeemerald-expansion](https://github.com/Bivurnum/decomps-introduction/wiki/pokeemerald%E2%80%90expansion)
