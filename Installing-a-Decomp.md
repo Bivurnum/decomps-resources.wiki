@@ -6,4 +6,4 @@ Notes:
 
 Most of the install instructions are just setting up the compiler so you can compile a new ROM with your code changes. Once you get to the section labeled "Installation", you are all set up to compile the ROM. From here, you just need to get the repository with all of the code files onto your device. Following the instructions in the "Installation" section will allow you to do that, but you may find it easier at this point to follow the instructions in the [GitHub Desktop](#github-desktop) section of this guide instead.
 
-Next section: [GitHub Desktop]()
+Next section: [GitHub Desktop](https://github.com/Bivurnum/decomps-introduction/wiki/GitHub-Desktop)
