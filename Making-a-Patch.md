@@ -30,6 +30,6 @@ Once you have everything filled in, just click the "Create Patch" button and it 
 
 ![](https://github.com/Bivurnum/decomps-introduction/blob/main/assets/images/rom_patcher_creator_filled.png)
 
-Congratulations! You can provide a copy of your patch to whoever you want and they can use it to [patch their own copy](#applying-a-patch) of your ROM hack! If you wanted to provide a download link for anyone to download it, you could host your patch on [Mediafire](https://www.mediafire.com/) and provide a link to that.
+Congratulations! You can provide a copy of your patch to whoever you want and they can use it to [patch their own copy](https://github.com/Bivurnum/decomps-introduction/wiki/Applying-a-Patch) of your ROM hack! If you wanted to provide a download link for anyone to download it, you could host your patch on [Mediafire](https://www.mediafire.com/) and provide a link to that.
 
 Next section: [Applying a Patch](https://github.com/Bivurnum/decomps-introduction/wiki/Applying-a-Patch)
