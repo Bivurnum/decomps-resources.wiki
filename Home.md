@@ -10,3 +10,4 @@
 * [Useful Commands](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Commands)
 * [Useful Programs](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Programs)
 * [Emulators](https://github.com/Bivurnum/decomps-introduction/wiki/Emulators)
+* [The Workflow](https://github.com/Bivurnum/decomps-introduction/wiki/The-Workflow)
