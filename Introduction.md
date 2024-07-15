@@ -13,4 +13,4 @@ This guide is mostly informed by information I have stumbled into over time, as 
 
 You can contact me ([on pokecommunity](https://www.pokecommunity.com/conversations/add?to=Bivurnum) or [on Reddit](https://www.reddit.com/user/Bivurnum/)) if you have any questions about the decomps. I'm no expert, but I'm happy to help however I can.
 
-Next Section: [Games With Decomps](https://github.com/Bivurnum/decomps-introduction/wiki/Games-with-Decomps)
+Next Section: [Games With Decomps](https://github.com/Bivurnum/decomps-resources/wiki/Games-with-Decomps)
