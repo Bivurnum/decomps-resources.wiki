@@ -6,4 +6,4 @@ There are a great many tutorials for the gen 3 decomps, and the list keeps growi
 
 * [pokecommunity](https://www.pokecommunity.com/forums/decomp-disassembly-tutorials.475/): These forums contain tutorials for both disassemblies (gen 1 and 2) and decomps. This list is a little harder to sort through, and some of these tutorials are also represented in the pokeemerald wiki, but there are some very useful guides in here if you take the time to look for them.
 
-Next section: [Making a Patch](https://github.com/Bivurnum/decomps-introduction/wiki/Making-a-Patch)
+Next section: [Making a Patch](https://github.com/Bivurnum/decomps-resources/wiki/Making-a-Patch)
