@@ -7,3 +7,4 @@
 * [pokeemerald-expansion](https://github.com/Bivurnum/decomps-introduction/wiki/pokeemerald%E2%80%90expansion)
 * [Installing a Decomp](https://github.com/Bivurnum/decomps-introduction/wiki/Installing-a-Decomp)
 * [GitHub Desktop](https://github.com/Bivurnum/decomps-introduction/wiki/GitHub-Desktop)
+* [Useful Commands](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Commands)
