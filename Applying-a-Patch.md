@@ -20,4 +20,4 @@ Once these are both filled in, just click the "Apply Patch" button and it will p
 
 That's it! Now you can play the new ROM in the [emulator](#emulators) of your choosing.
 
-[Back to Home Page]()
+[Back to Home Page](https://github.com/Bivurnum/decomps-introduction/wiki)
