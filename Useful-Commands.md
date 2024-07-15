@@ -18,4 +18,4 @@ This is a list of commands that can be useful when working with a decomp. These 
 
 * `^C` is not so much a command as it is a useful prompt. Pressing the CONTROL key and the C key together while the console is running a command will stop the operation. This is useful if you need to interrupt the compilation process.
 
-Next section: [Useful Programs]()
+Next section: [Useful Programs](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Programs)
