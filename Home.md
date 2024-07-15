@@ -11,3 +11,4 @@
 * [Useful Programs](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Programs)
 * [Emulators](https://github.com/Bivurnum/decomps-introduction/wiki/Emulators)
 * [The Workflow](https://github.com/Bivurnum/decomps-introduction/wiki/The-Workflow)
+* [Pulling Feature Branches](https://github.com/Bivurnum/decomps-introduction/wiki/Pulling-Feature-Branches)
