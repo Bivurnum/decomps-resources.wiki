@@ -13,3 +13,4 @@
 * [The Workflow](https://github.com/Bivurnum/decomps-introduction/wiki/The-Workflow)
 * [Pulling Feature Branches](https://github.com/Bivurnum/decomps-introduction/wiki/Pulling-Feature-Branches)
 * [Tutorials](https://github.com/Bivurnum/decomps-introduction/wiki/Tutorials)
+* [Making a Patch](https://github.com/Bivurnum/decomps-introduction/wiki/Making-a-Patch)
