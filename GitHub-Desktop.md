@@ -10,4 +10,4 @@ I cannot overstate how much easier GitHub Desktop makes working with decomps. Fo
 
 Many of the upcoming sections will assume you are using GitHub Desktop. Any individual steps that mention GitHub Desktop can be skipped if you opt not to use it. ([This guide](https://www.pokecommunity.com/threads/about-the-basics-of-git-and-starting-a-project-with-the-pokeemerald-expansion.432321/) by Lunos can help you use git for your project if you can't/don't want to use GitHub Desktop.)
 
-Next section: [Useful Commands](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Commands)
+Next section: [Useful Commands](https://github.com/Bivurnum/decomps-resources/wiki/Useful-Commands)
