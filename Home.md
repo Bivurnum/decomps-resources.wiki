@@ -2,3 +2,4 @@
 
 Individual Sections:
 * [Introduction](https://github.com/Bivurnum/decomps-introduction/wiki/Introduction)
+* [Games with Decomps](https://github.com/Bivurnum/decomps-introduction/wiki/Games-with-Decomps)
