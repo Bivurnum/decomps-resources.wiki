@@ -1,5 +1,6 @@
+## Main Article
 [A Beginners Guide to Hacking Gen 3 Pokémon Games With Decomps](https://github.com/Bivurnum/decomps-introduction/wiki/A-Beginners-Guide-to-Hacking-Gen-3-Pok%C3%A9mon-Games-With-Decomps)
 
-Individual Sections:
+### Individual Sections:
 * [Introduction](https://github.com/Bivurnum/decomps-introduction/wiki/Introduction)
 * [Games with Decomps](https://github.com/Bivurnum/decomps-introduction/wiki/Games-with-Decomps)
