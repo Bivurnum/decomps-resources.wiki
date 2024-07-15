@@ -9,3 +9,4 @@
 * [GitHub Desktop](https://github.com/Bivurnum/decomps-introduction/wiki/GitHub-Desktop)
 * [Useful Commands](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Commands)
 * [Useful Programs](https://github.com/Bivurnum/decomps-introduction/wiki/Useful-Programs)
+* [Emulators](https://github.com/Bivurnum/decomps-introduction/wiki/Emulators)
