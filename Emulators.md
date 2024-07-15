@@ -4,7 +4,7 @@ Emulators are programs that allow you to run games outside of their original har
 
 * [**Visual Boy Advance**](https://visualboyadvance.org/): This is a decently popular emulator that has been around for a good while. It's never given me trouble.
 
-* [**Delta**](https://faq.deltaemulator.com/): While not really useful for testing changes, it is worth mentioning that it exists. It hasn't been around super long, but it is likely the most accessible way for people to play GBA ROMs on their phones. As far as I know, it is the only functional and free phone emulator on all the official app stores.
+* [**Delta**](https://faq.deltaemulator.com/): While not really useful for testing changes, it is worth mentioning that it exists. It hasn't been around super long, but it is likely one of the more accessible ways for people to play GBA ROMs on their phones. As far as I know, it is the only functional and free phone emulator that is on all the official app stores.
 
 This is not yet a complete list. <!-- CHANGE LATER -->
 
