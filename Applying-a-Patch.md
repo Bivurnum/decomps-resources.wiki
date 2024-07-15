@@ -18,6 +18,6 @@ Where it says "ROM File", you will provide the unedited base ROM you want to app
 Where it says "Patch File", you will provide the patch for the ROM hack you want to play.  
 Once these are both filled in, just click the "Apply Patch" button and it will prompt you to name the new ROM and designate where on your device you would like to download it.
 
-That's it! Now you can play the new ROM in the [emulator](#emulators) of your choosing.
+That's it! Now you can play the new ROM in the [emulator](https://github.com/Bivurnum/decomps-introduction/wiki/Emulators) of your choosing.
 
 [Back to Home Page](https://github.com/Bivurnum/decomps-introduction/wiki)
