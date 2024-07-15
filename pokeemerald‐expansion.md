@@ -9,4 +9,4 @@ While pokeemerald-expansion is based on pokeemerald, it is not meant to be just 
 
 You can find the [install instructions for pokeemerald-expansion here](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/INSTALL.md).
 
-Next section: [Installing a Decomp](https://github.com/Bivurnum/decomps-introduction/wiki/Installing-a-Decomp)
+Next section: [Installing a Decomp](https://github.com/Bivurnum/decomps-resources/wiki/Installing-a-Decomp)
