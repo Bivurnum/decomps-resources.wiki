@@ -8,4 +8,4 @@ Emulators are programs that allow you to run games outside of their original har
 
 This is not yet a complete list. <!-- CHANGE LATER -->
 
-Next section: [The Workflow]()
+Next section: [The Workflow](https://github.com/Bivurnum/decomps-introduction/wiki/The-Workflow)
