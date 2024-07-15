@@ -8,4 +8,4 @@
 
 * [**Tilemap Studio**](https://github.com/Rangi42/tilemap-studio/blob/master/README.md): A tool for working with the decomp tilemaps, like the region map or the title screen.
 
-Next section: [Emulators]()
+Next section: [Emulators](https://github.com/Bivurnum/decomps-introduction/wiki/Emulators)
