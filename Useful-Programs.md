@@ -2,7 +2,7 @@
 
 * [**Porymap**](https://github.com/huderlem/porymap/blob/master/README.md): This program is required if you want to change the maps in the game. It also makes it extremely easy to alter the overworld objects (NPCs), wild Pokémon encounter rates, and metatiles. I will be adding a Porymap beginner's tutorial to this guide later. <!-- CHANGE LATER -->
 
-* [**Poryscript**](https://github.com/huderlem/poryscript/blob/master/README.md): This isn't really a program. It's a new programming language that can be incorporated directly into your project to make scripting easier. See the [Scripting](#scripting) section for more info.
+* [**Poryscript**](https://github.com/huderlem/poryscript/blob/master/README.md): This isn't really a program. It's a new programming language that can be incorporated directly into your project to make scripting easier. <!-- See the [Scripting](#scripting) section for more info. -->
 
 * [**GraphicsGale**](https://graphicsgale.com/us/): This is what I recommend for creating/altering most sprites and tilesets. I know there are other sprite editors out there, but this is the one I'm most comfortable with and it also seems to be the one that most decomp graphics tutorials use.
 
