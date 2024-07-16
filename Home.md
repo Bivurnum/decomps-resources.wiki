@@ -12,3 +12,6 @@
 * [Tutorials](https://github.com/Bivurnum/decomps-resources/wiki/Tutorials)
 * [Making a Patch](https://github.com/Bivurnum/decomps-resources/wiki/Making-a-Patch)
 * [Applying a Patch](https://github.com/Bivurnum/decomps-resources/wiki/Applying-a-Patch)
+
+## Other Guides
+* [Commonly Used Files](https://github.com/Bivurnum/decomps-resources/wiki/Commonly-Used-Files)
