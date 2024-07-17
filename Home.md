@@ -15,3 +15,7 @@
 
 ## Other Guides
 * [Commonly Used Files](https://github.com/Bivurnum/decomps-resources/wiki/Commonly-Used-Files)
+
+## Incomplete Guides
+These guides are still in the process of being written and the information may be incomplete or hard to follow. I still wanted to make them available to people who may find them useful, even in their unfinished states.
+* [Scripting](https://github.com/Bivurnum/decomps-resources/blob/main/wiki_sections/SCRIPTING.md)
