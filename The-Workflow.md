@@ -18,4 +18,4 @@ Once that is done, you're ready to work on your ROM hack. This next list of step
 
 When you are finished working on your project for now, you can just close everything normally. When you want to come back to it, just follow the instructions at the beginning of this section again.
 
-Next section: [Pulling Feature Branches](https://github.com/Bivurnum/decomps-resources/wiki/Pulling-Feature-Branches)
+Next section: [Adding Feature Branches](https://github.com/Bivurnum/decomps-resources/wiki/Adding-Feature-Branches)
