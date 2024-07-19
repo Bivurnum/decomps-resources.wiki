@@ -17,6 +17,3 @@ Beginners Guide
 
 Other Guides
 * [Commonly Used Files](https://github.com/Bivurnum/decomps-resources/wiki/Commonly-Used-Files)
-
-Incomplete Guides
-* [Scripting](https://github.com/Bivurnum/decomps-resources/blob/main/wiki_sections/SCRIPTING.md)
