@@ -8,7 +8,7 @@
 * [Useful Programs](https://github.com/Bivurnum/decomps-resources/wiki/Useful-Programs)
 * [Emulators](https://github.com/Bivurnum/decomps-resources/wiki/Emulators)
 * [The Workflow](https://github.com/Bivurnum/decomps-resources/wiki/The-Workflow)
-* [Pulling Feature Branches](https://github.com/Bivurnum/decomps-resources/wiki/Pulling-Feature-Branches)
+* [Applying Feature Branches](https://github.com/Bivurnum/decomps-resources/wiki/Applying-Feature-Branches)
 * [Tutorials](https://github.com/Bivurnum/decomps-resources/wiki/Tutorials)
 * [Making a Patch](https://github.com/Bivurnum/decomps-resources/wiki/Making-a-Patch)
 * [Applying a Patch](https://github.com/Bivurnum/decomps-resources/wiki/Applying-a-Patch)
