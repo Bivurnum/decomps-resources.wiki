@@ -17,3 +17,6 @@ Beginners Guide
 
 Other Guides
 * [Commonly Used Files](https://github.com/Bivurnum/decomps-resources/wiki/Commonly-Used-Files)
+
+Tutorials
+* [Easily Toggle Different Wild Encounters](https://github.com/Bivurnum/decomps-resources/wiki/Easily-Toggle-Different-Wild-Encounters)
