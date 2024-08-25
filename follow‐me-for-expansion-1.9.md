@@ -1,4 +1,4 @@
-I have updated ghoulslash’s follow-me feature branch to be compatible with version 1.9 of pokeemerald-expansion. Most of ghoulslash’s original code remains intact, so most of the credit still goes to them. I have, however, included some of my own quality of life features with this updated version. My changes are outlined further down this page.
+I have updated [ghoulslash’s follow-me feature branch](https://github.com/ghoulslash/pokeemerald/tree/follow_me) to be compatible with version 1.9 of pokeemerald-expansion. Most of ghoulslash’s original code remains intact, so most of the credit still goes to them. I have, however, included some of my own quality of life features with this updated version. My changes are outlined further down this page.
 
 To merge the branch into your project, enter these two commands into the console:  
 `git remote add Bivurnum https://github.com/Bivurnum/pokeemerald`  
