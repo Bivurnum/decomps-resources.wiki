@@ -20,3 +20,4 @@ Other Guides
 
 Tutorials
 * [Easily Toggle Different Wild Encounters](https://github.com/Bivurnum/decomps-resources/wiki/Easily-Toggle-Different-Wild-Encounters)
+* [follow-me for expansion 1.9](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9)
