@@ -25,6 +25,8 @@ You can use the `applymovement` macro on a follower by using `OBJ_EVENT_ID_FOLLO
 
 You can also use `facefollower` to make both the player and the follower face each other.
 
+To make sure the follower uses the correct animation frames, you should add an entry to `gFollowerAlternateSprites` in [src/follow_me.c](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/src/follow_me.c#L73). Only do this if your object has distinct animation frames for different behaviors (running, biking, surfing, etc). Follow the template for May that already exists there.
+
 ### Check for Follower
 You can use the `checkfollower` macro to check whether or not a follow-me follower currently exists. It will set `VAR_RESULT` to `TRUE` if a follower exists, otherwise it will be set to `FALSE`.
 
