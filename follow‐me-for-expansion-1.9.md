@@ -9,7 +9,7 @@ Or if you want to apply the changes manually, you can find the comparison here:
 
 ## How to Use
 ### Set the Follower
-The `setfollower` macro will turn the specified object into a follower. It requires the object id, the [follower flags](#follower_flags), and optionally the name of a custom script you want to run when the player interacts with the follower. If you do not include a script name, the follower will default to their normal interaction script. If there is a follower Pokémon present, it will be returned to its Pokeball until the follow-me follower is destroyed.
+The `setfollower` macro will turn the specified object into a follower. It requires the object id, the [follower flags](#follower_flags), and optionally the name of a custom script you want to run when the player interacts with the follower. If you do not include a script name (or you set it to `0`), the follower will default to their normal interaction script. If there is a follower Pokémon present, it will be returned to its Pokeball until the follow-me follower is destroyed.
 
 Here's an example:  
 `setfollower 3, FOLLOWER_ALL, MyScript_Eventscript_CustomFollowerScript`  
