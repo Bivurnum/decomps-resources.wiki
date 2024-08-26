@@ -31,7 +31,7 @@ To make sure the follower uses the correct animation frames, you should add an e
 You can use the `checkfollower` macro to check whether or not a follow-me follower currently exists. It will set `VAR_RESULT` to `TRUE` if a follower exists, otherwise it will be set to `FALSE`.
 
 ### Destroy the Follower
-The `destroyfollower` macro acts similarly to `removeobject`. It removes the follower object instantly and sets their flag (if they have one). If you have them enabled, the Pokémon follower will reappear the next time the player takes a step.
+The `destroyfollower` macro acts similarly to `removeobject`. It removes the follower object instantly and sets their flag (if they have one). If you have Pokémon followers enabled, the Pokémon will reappear the next time the player takes a step.
 
 ### Doorway Facing
 By default, the player will turn to face the follower whenever they exit a doorway. In [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/include/constants/follow_me.h), you can toggle `FACE_FOLLOWER_ON_DOOR_EXIT` to FALSE if you want to disable that behavior.
