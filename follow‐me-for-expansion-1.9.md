@@ -9,11 +9,11 @@ Or if you want to apply the changes manually, you can find the comparison here:
 
 ## How to Use
 ### Set the Follower
-The `setfollower` macro will turn the specified object into a follower. It requires the object id, the [follower flags](#follower_flags), and optionally a custom script and a [battle partner](#battle_partner). If you do not include a custom script name (or you set it to `0`), the follower will default to their normal interaction script. If there is a follower Pokémon present, it will be returned to its Pokeball until the follow-me follower is destroyed.
+The `setfollower` macro will turn the specified object into a follower. It requires the object id, the [follower flags](#follower-flags), and optionally a custom script and a [battle partner](#battle-partner). If you do not include a custom script name (or you set it to `0`), the follower will default to their normal interaction script. If there is a follower Pokémon present, it will be returned to its Pokeball until the follow-me follower is destroyed.
 
 Here's an example:  
 `setfollower 3, FOLLOWER_ALL, MyScript_Eventscript_CustomFollowerScript, PARTNER_STEVEN`  
-This would turn object number 3 on the current map into a follower, give them access to all following behaviors, run that custom script when the player interacts with them, and adds the Steven battle partner to the follower ([more on this later](#battle_partner)).
+This would turn object number 3 on the current map into a follower, give them access to all following behaviors, run that custom script when the player interacts with them, and adds the Steven battle partner to the follower ([more on this later](#battle-partner)).
 
 ### Follower Flags
 These are required to tell the game what behavior you want the follower to have. They are defined in [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/include/constants/follow_me.h). The second list of flags is the same as the first, but with shortened names to make them easier to type when scripting. The first 7 flags in the list are individual behaviors, whereas the remaining three are bundles of flags. For example, if you use `CAN_SURF` in `setfollower`, the follower will be able to Surf behind the player. If you use `ALL_WATER` instead, the follower will be able to Dive and go up Waterfalls in addition to being able to Surf. Feel free to add your own custom bundles of flags to the file to meet your needs.
