@@ -27,7 +27,7 @@ Keep in mind that certain flags should only be used if the object has the unique
 To make sure the follower uses the correct animation frames, you should add an entry to `gFollowerAlternateSprites` in [src/follow_me.c](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/src/follow_me.c#L73). Only do this if your object has distinct animation frames for different behaviors (running, biking, surfing, etc). Follow the template for May or Brendan that already exists there.
 
 ### Follower Movements
-You can use the `applymovement` macro on a follower by using `OBJ_EVENT_ID_FOLLOWER` for the object id. This is convenient for making the follower walk off-screen before destroying them. If a follower is not immediately next to the player while the controls aren't locked, the follower will try to take steps to get back into position as the player moves, sometimes walking through impassable areas (like through the middle of buildings).
+You can use the `applymovement` macro on a follower by using `OBJ_EVENT_ID_FOLLOW_ME` for the object id. This is convenient for making the follower walk off-screen before destroying them. If a follower is not immediately next to the player while the controls aren't locked, the follower will try to take steps to get back into position as the player moves, sometimes walking through impassable areas (like through the middle of buildings).
 
 You can also use `facefollower` to make both the player and the follower face each other.
 
