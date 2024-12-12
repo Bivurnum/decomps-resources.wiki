@@ -2,8 +2,10 @@
 > **There is currently a game breaking bug associated with trying to bike or surf with a follower present.**  
 > **Biking and surfing have been temporarily disabled while a follow-me follower is active.**  
 > **All other aspects of this branch are working properly.**
+>
+> **Update:** expansion version 1.10 appears to have fixed the main issue with this bug. I still need to do some tweaking to make biking/surfing/diving work properly, but it shouldn't take me too long. Until then, those functionalities will remain isolated from regular use.
 
-I have updated [ghoulslash’s follow-me feature branch](https://github.com/ghoulslash/pokeemerald/tree/follow_me) to be compatible with version 1.9 of pokeemerald-expansion. Most of ghoulslash’s original code remains intact, so most of the credit still goes to them. I have, however, included some of my own quality of life features with this updated version.
+I have updated [ghoulslash’s follow-me feature branch](https://github.com/ghoulslash/pokeemerald/tree/follow_me) to be compatible with versions 1.9 and 1.10 of pokeemerald-expansion. Most of ghoulslash’s original code remains intact, so most of the credit still goes to them. I have, however, included some of my own quality of life features with this updated version.
 
 To merge the branch into your project, enter these two commands into the console:  
 `git remote add Bivurnum https://github.com/Bivurnum/pokeemerald`  
@@ -11,6 +13,13 @@ To merge the branch into your project, enter these two commands into the console
 
 Or if you want to apply the changes manually, you can find the comparison here:  
 [https://github.com/rh-hideout/pokeemerald-expansion/compare/master...Bivurnum:pokeemerald:follow-me-expansion](https://github.com/rh-hideout/pokeemerald-expansion/compare/master...Bivurnum:pokeemerald:follow-me-expansion)
+
+<details>
+    <summary><i>Note for merging into expansion 1.10:</i></summary>
+
+>   Any merge conflicts should be able to be resolved by accepting both changes (current first).  
+>   Any files that have been deleted in 1.10 can remain deleted.
+</details>
 
 ## How to Use
 ### Set the Follower
