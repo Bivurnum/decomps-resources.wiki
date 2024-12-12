@@ -29,6 +29,11 @@ Then, you will go to src/map_preview_screen.c and add a new section in the `sMap
 * `flagId` is just the name of the flag you want to set when visiting this map for the first time. The flag state determines how long the map preview will last on screen; it gets a shorter duration if the player has been to that map before. A lot of Emerald maps already have associated flags, but Petalburg Woods does not have one by default, so I repurposed one of the unused flags for use in this example. If you don't want to use a flag, you can enter `MPS_FLAG_NULL` here and the duration will have its own custom value (this can be adjusted in the configs in include/map_preview_screen.h).
 * `image` is the image you'd like to use for the preview screen. The full list of options can be found in include/map_preview_screen.h under `PreviewImageId`.
 
+### Scripting
+Two new scripting macros have been added:
+* `mappreview` fades the screen to black, runs a map preview for the current map, then fades back from black before continuing the script. This uses the behavior of `MPS_TYPE_WEATHER`, regardless of the designated type of the map.
+* `mappopup` initiates the vanilla map name popup for the current map.
+
 ### Configs
 In the include/map_preview_screen.h file, there are a few configs you can customize for the map previews.
 * `MPS_DURATION_LONG` determines how many frames the map preview lasts on screen the first time the player enters that map.
@@ -38,5 +43,5 @@ In the include/map_preview_screen.h file, there are a few configs you can custom
 * `MPS_WEATHER_FADE_SPEED` determines how quickly the fade to black animation plays at the end of `MPS_TYPE_WEATHER`. A larger value makes it fade out slower. A smaller value (even a negative number) makes it fade out faster.
 
 ### Notes
-* Keep in mind that ON_FRAME mapscripts may not play nice with the `MPS_TYPE_BASIC` map previews due to the mapscript running before the map preview screen has fully faded out. You could use `MPS_TYPE_WEATHER` to get around this.
+* Keep in mind that ON_FRAME mapscripts may not play nice with the `MPS_TYPE_BASIC` map previews due to the mapscript running before the map preview screen has fully faded out. You could use `MPS_TYPE_WEATHER` or the `mappreview` script macro to get around this.
 * This branch appropriates some of the unused system flags. If you aren't going to use the existing map previews (specifically for the FireRed map sections), you can delete any of those sections from the two map_preview_screen files listed earlier. Or you can replace the `flagId`s with `MPS_FLAG_NULL`. This will free up those flags to be used elsewhere.
