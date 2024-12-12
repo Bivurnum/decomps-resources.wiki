@@ -40,6 +40,7 @@ In the include/map_preview_screen.h file, there are a few configs you can custom
 * `MPS_DURATION_SHORT` determines how many frames the map preview lasts on screen after the map's flag has been set.
 * `MPS_DURATION_NO_FLAG` determines how many frames the map preview lasts if the flag has been set to `MPS_FLAG_NULL`.
 * `MPS_DURATION_ALWAYS` overrides all other duration values if it is set to anything but 0.
+* `MPS_DURATION_SCRIPT` determines how many frames the map preview lasts when triggered by `mappreview`. It is not affected by `MPS_DURATION_ALWAYS`.
 * `MPS_WEATHER_FADE_SPEED` determines how quickly the fade to black animation plays at the end of `MPS_TYPE_WEATHER`. A larger value makes it fade out slower. A smaller value (even a negative number) makes it fade out faster.
 
 ### Notes
