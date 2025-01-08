@@ -1,4 +1,7 @@
+<a name="mps-fade-in-gif"></a>
 ![map_preview_example](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/map_preview_example.gif)
+
+If you are using pokeemerald-expansion version 1.9 and above, you should use my [`map-previews-expansion`](https://github.com/Bivurnum/pokeemerald/tree/map-previews-expansion) branch instead.
 
 I implemented FireRed's map preview screen feature in pokeemerald and pokeemerald-expansion. This will allow you to use these map preview screens for whatever maps you want. Incidentally, I made this branch entirely from scratch before I found out that [ghoulslash had already done it](https://www.pokecommunity.com/threads/map-previews.435664/) years ago! Our code is very similar, mostly because the majority of it is just directly ported from pokefirered. Full credit to ghoulslash for beating me to the punch! However, I did make some tweaks to the code to make it generally easier for most people to use.
 
@@ -10,8 +13,6 @@ Enter the following commands into the console:
 
 Or, if you want to apply the changes manually, you can find the comparison with all of my changes here:  
 [https://github.com/pret/pokeemerald/compare/master...Bivurnum:pokeemerald:frlg-map-previews](https://github.com/pret/pokeemerald/compare/master...Bivurnum:pokeemerald:frlg-map-previews)
-
-If you are using pokeemerald-expansion version 1.9 and above, you should use my [`map-previews-expansion` branch](https://github.com/Bivurnum/pokeemerald/tree/map-previews-expansion) instead.
 
 ## Using the Map Previews
 I'll be using an example of adding a map preview to Petalburg Woods for this section.
@@ -25,7 +26,10 @@ Then, you will go to src/map_preview_screen.c and add a new section in the `sMap
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/sMapPreviewScreenData_example.png)
 
 * `mapsec` is just the name of the map section your map is in. This map preview will apply to all maps within this map section (but not when traveling between maps within the same map section, similarly to the map name popups). If it doesn't have one alredy, the mapsec will need an entry in src/data/region_map/region_map_sections.json for the map name to show up in the map preview.
-* `type` will be either `MPS_TYPE_BASIC`, `MPS_TYPE_FADE_IN` or `MPS_TYPE_CAVE`. If it is set to `MPS_TYPE_CAVE`, the game will perform the warp animation for entering a cave at the end of the map preview. Due to some weather effects visually blending into `MPS_TYPE_FADE_IN`, you can use `MPS_TYPE_BASIC` to make sure the map preview has completely faded out before the map is loaded in, ensuring there is no interaction with the weather effect.
+* `type` will be either `MPS_TYPE_BASIC`, `MPS_TYPE_FADE_IN` or `MPS_TYPE_CAVE`.
+  * `MPS_TYPE_BASIC` will show the map preview, then fade to black before loading into the new map.
+  * `MPS_TYPE_FADE_IN` will fade the map preview into the new map (see the [gif at the top of this page](#mps-fade-in-gif) for example).
+  * `MPS_TYPE_CAVE` will perform the warp animation for entering a cave at the end of the map preview, before the map is loaded in.
 * `flagId` is just the name of the flag you want to set when visiting this map for the first time. The flag state determines how long the map preview will last on screen; it gets a shorter duration if the player has been to that map before. A lot of Emerald maps already have associated flags, but Petalburg Woods does not have one by default, so I repurposed one of the unused flags for use in this example. If you don't want to use a flag, you can enter `MPS_FLAG_NULL` here and the duration will have its own custom value (this can be adjusted in the configs in include/map_preview_screen.h).
 * `image` is the image you'd like to use for the preview screen. The full list of options can be found in include/map_preview_screen.h under `PreviewImageId`.
 
