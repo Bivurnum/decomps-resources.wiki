@@ -45,4 +45,3 @@ In the include/map_preview_screen.h file, there are a few configs you can custom
 
 ### Notes
 * Keep in mind that ON_FRAME mapscripts may not play nice with the `MPS_TYPE_BASIC` map previews due to the mapscript running before the map preview screen has fully faded out. You could use `MPS_TYPE_WEATHER` or the `mappreview` script macro to get around this.
-* This branch appropriates some of the unused system flags. If you aren't going to use the existing map previews (specifically for the FireRed map sections), you can delete any of those sections from the two map_preview_screen files listed earlier. Or you can replace the `flagId`s with `MPS_FLAG_NULL`. This will free up those flags to be used elsewhere.
