@@ -41,6 +41,7 @@ Then, you will go to ***src/map_preview_screen.c*** and add a new section in the
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/sMapPreviewScreenData_example.png)
 
 * `mapsec` is just the name of the map section your map is in. This map preview will apply to all maps within this map section (but not when traveling between maps within the same map section, similarly to the map name popups). If it doesn't have one alredy, the mapsec will need an entry in ***src/data/region_map/region_map_sections.json*** for the map name to show up in the map preview.
+<a name="type"></a>
 * `type` will be either `MPS_TYPE_BASIC`, `MPS_TYPE_FADE_IN` or `MPS_TYPE_CAVE`.
   * `MPS_TYPE_BASIC` will show the map preview, then fade to black before loading into the new map.
   * `MPS_TYPE_FADE_IN` will fade the map preview into the new map (see the [gif at the top of this page](#mps-fade-in-gif) for example).
