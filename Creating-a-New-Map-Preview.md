@@ -40,3 +40,8 @@ Finally, you need to make sure that the image is properly indexed.
 >   
 >   Make sure to save the image when you are done.
 </details>
+
+# The Tilemap
+Now that we have our image, we need to covert it into a tile sheet and generate a tilemap using [Tilemap Studio](https://github.com/Rangi42/tilemap-studio/blob/master/README.md).
+
+In Tilemap Studio, 
