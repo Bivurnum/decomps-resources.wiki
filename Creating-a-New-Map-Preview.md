@@ -88,7 +88,7 @@ This is where the instructions diverge based on what behavior you want your map 
 * If your map preview will use [`MPS_TYPE_BASIC`](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type) or [`MPS_TYPE_CAVE`](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type), follow the instructions in the [No Fade](#no-fade) section.
 
 ## Fade In
-Because the map preview will fade into the overworld map, the map preview palettes will be loaded into palette slots that don't interfere with the overworld palettes. Specifically, they will be loaded into slots D, E, and F. So, we need to change the palettes in the tilemap to match. If you open the new tiles.png file in your image editor, you can see how many palettes the map preview ended up with:
+Because the map preview will fade into the overworld map, the map preview palettes will be loaded into palette slots that don't interfere with the overworld palettes. Specifically, they will be loaded into slots `D`, `E`, and `F`. So, we need to change the palettes in the tilemap to match. If you open the new tiles.png file in your image editor, you can see how many palettes the map preview ended up with:
 
 <details>
     <summary><i>Aseprite:</i></summary>
