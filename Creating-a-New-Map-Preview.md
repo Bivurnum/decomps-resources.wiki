@@ -172,12 +172,12 @@ I'm going to move the palettes around so none of them get loaded into palette sl
 <details>
     <summary><i>Aseprite:</i></summary>
 
->   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_16_palette.png)
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_16_palettes.png)
 </details>
 <details>
     <summary><i>Graphics Gale:</i></summary>
 
->   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_16_palette.png)
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_16_palettes.png)
 </details>
 
 Remember that you can move whole 16-color palettes to different positions in the png, but you should not rearrange the order of the colors within any individual 16-color palette. The Image to Tiles function sets the colors to very specific positions and you don't want to mess around with that unless you really know what you are doing. It's a pain in the butt!  
