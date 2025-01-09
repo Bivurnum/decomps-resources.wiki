@@ -7,6 +7,36 @@ I'm not much of an artist myself, so I will leave the design of the image to you
 
 The GBA display is exactly 240x160 pixels, so if your base image is larger than that you will have to crop it to fit. My image is a little too wide, so I'll have to trim it down. I also want to incorporate the cinematic black bars, like they used in the FRLG games, so I'll have to trim quite a bit off of the top and bottom as well.
 
-I have created a template image that is an exact copy of the FRLG map preview, including the black bars and text box. 
+I have created a template image that is an exact copy of the FRLG map preview, including the black bars and text box. You can find the image [here](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/blob/main/Other/Bivurnum/map_preview_template.png). Feel free to use it for your own previews:
 
-![]()
+![](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/blob/main/Other/Bivurnum/map_preview_template.png)
+
+Now I have my map preview exactly how I want it to look in game:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/alph_map_preview_image.png)
+
+You're probably wondering why there is a big yellow bar along the right side of the image. Those extra tiles are needed because the game will load some tiles off screen. Without the yellow bar taking up that space, some of our map preview tiles would load there instead, screwing up the image. So while the GBA display is only 240x160, all map preview images must be 256x160 pixels in size. Don't worry. Those extra tiles won't show up in the game. (So you can make them whatever color you want. They don't have to be yellow.)
+
+Finally, you need to make sure that the image is properly indexed.  
+<details>
+    <summary><i>How to index an image in Aseprite:</i></summary>
+
+>   You just need to click `Sprite`, then `Color Mode`, then make sure the `Indexed` option is checked.
+>   
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_index_example.png)
+>   
+>   Make sure to save the image when you are done.
+</details>
+<details>
+    <summary><i>How to index an image in Graphics Gale:</i></summary>
+
+>   You need to click `All Frames`, then `Color Depth...`.
+>   
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_color_depth.png)
+>   
+>   Then select the `8bpp` option and click `OK`.
+>   
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_8bpp.png)
+>   
+>   Make sure to save the image when you are done.
+</details>
