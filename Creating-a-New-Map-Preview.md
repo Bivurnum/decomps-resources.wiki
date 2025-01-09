@@ -75,7 +75,8 @@ My Image to Tiles window looks like this now:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/image_to_tiles_window_filled.png)
 
-Now click `OK`. You'll get a little alert telling you it was a success. Click `OK` to close it.  
+Now click `OK`. You should get a little alert telling you it was a success. If you get an error about too many palettes, you may have to edit your initial image to remove some unique colors or redraw parts of the image so the multiple palettes have to share less colors between them in order to transition smoothly from one palette to another.
+
 Now it will display your new tile sheet and tilemap:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles.png)
@@ -133,6 +134,55 @@ If your tiles.png file ended up with more than two palettes, you may have to edi
 
 Make sure to save your changes.
 
-The following No Fade section should be skipped if your map preview uses `MPS_TYPE_FADE_IN`. **[CLICK HERE]() to go to the next relevant section.**
+The following No Fade section should be skipped if your map preview uses `MPS_TYPE_FADE_IN`. **[CLICK HERE](#map-name-text) to go to the next relevant section.**
 
 ## No Fade
+If you open the new tiles.png file in your image editor, you can see how many palettes the map preview ended up with:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_2_palettes.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_2_palettes.png)
+</details>
+
+If your image has 14 palettes or less, you can [CLICK HERE](#map-name-text) to move to the next section. My image ended up with two palettes, which is a small enough number that I don't have to do anything else in this section.
+
+If your image has 15 or 16 palettes, continue with this section. 
+
+I'm going to show you a different example that ended up with 15 palettes:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_15_palettes.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_15_palettes.png)
+</details>
+
+I'm going to move the palettes around so none of them get loaded into palette slot `E`. Palette slot `E` is reserved specifically for the colors used for the text that displays the map name. For now, we just want to leave the 15<sup>th</sup> palette empty, like so:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_16_palettes.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_16_palettes.png)
+</details>
+
+Remember that you can move whole 16-color palettes to different positions in the png, but you should not rearrange the order of the colors within any individual 16-color palette. The Image to Tiles function sets the colors to very specific positions and you don't want to mess around with that unless you really know what you are doing. It's a pain in the butt!  
+As long as you follow what I do in my screenshots, you should be fine.
+
+Make sure to save your changes.
+
+# Map Name Text
