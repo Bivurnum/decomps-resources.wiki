@@ -34,7 +34,7 @@ Finally, you need to make sure that the image is properly indexed.
 >   
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_color_depth.png)
 >   
->   Then select the `8bpp` option and click `OK`.
+>   Because map preview images use more than one 16-color palette, you should select the `8bpp` option. Then click `OK`.
 >   
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_8bpp.png)
 >   
@@ -43,5 +43,13 @@ Finally, you need to make sure that the image is properly indexed.
 
 # The Tilemap
 Now that we have our image, we need to covert it into a tile sheet and generate a tilemap using [Tilemap Studio](https://github.com/Rangi42/tilemap-studio/blob/master/README.md).
+<details>
+    <summary><i>A note to Mac users:</i></summary>
 
-In Tilemap Studio, 
+>   While there are experimental versions of Tilemap Studio for Mac, the Image to Tiles feature used in this guide does not currently work properly on a Mac.  
+>   Feel free to contact me on Discord (@Bivurnum) and I will help you generate a tile sheet and tilemap myself if I am available to do so.
+</details>
+
+In Tilemap Studio, we want to use the Image to Tiles feature.
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_image_to_tiles.png)
