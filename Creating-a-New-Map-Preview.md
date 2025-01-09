@@ -63,4 +63,14 @@ For the `Input` and `Output` options, click where it says `No file selected` and
 * The `Input` should be the png image you just created.
 * The `Output` should be the location you want the tile sheet and tilemap files to be generated. I recommend making a new folder for your map inside of the ***graphics/map_previews*** folder and setting the `Output` there. The name of the new files can be whatever you want, but if you want to match what is used for the vanilla map previews, I recommend setting the name to "tiles".
 
+If you want, you can check the box that says `Avoid extra blank tiles at the end`. That will make the tile sheet only contain tiles that are used in the image, saving a tiny bit of space. However, it is not strictly necessary and I will not be using it in this example. Just keep in mind that it might alter the dimensions of the tiles image to be different than my example, but it will still work properly.
+
+The Tilemap `Format` should be set to `GBA tiles + 4bpp palettes`.
+
+The Palette `Format` should be set to `Indexed in tileset image`.
+
+Check the box for `Color 0` and choose what color you want to use for transparency in all of the palettes. The transparent color won't be used in the visible part of the image, so it doesn't really matter. I like to use the color of the tiles that will be off screen in order to minimize the number of unique colors required in the palettes. (The yellow color is `FFFF00`)
+
+All of my Image to Tiles setting look like this now:
+
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/image_to_tiles_window_filled.png)
