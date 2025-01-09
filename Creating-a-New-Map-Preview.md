@@ -83,14 +83,50 @@ Now it will display your new tile sheet and tilemap:
 # The Palettes
 You may have noticed that the colors of some of the tiles are not correct. This is FINE. The current version of Tilemap Studio (4.0.1) sets all of the tiles in the image to use the first palette for whatever reason. However, as long as you retain the order of the colors in each palette in the png, the game will assign them the correct palette and the map preview will show up with the proper colors.
 
-If you click on the `Palettes` tab, you can see what tiles will use which palettes:
+This is where the instructions diverge based on what behavior you want your map preview to have in game.
+* If your map preview will use `MPS_TYPE_FADE_IN`, follow the instructions in the [Fade In](#fade-in) section.
+* If your map preview will use `MPS_TYPE_BASIC` or `MPS_TYPE_CAVE`, follow the instructions in the [No Fade](#no-fade) section.
+
+## Fade In
+Because the map preview will fade into the overworld map, the map preview palettes will be loaded into palette slots that don't interfere with the overworld palettes. Specifically, they will be loaded into slots D, E, and F. So, we need to change the palettes in the tilemap to match. If you open the new tiles.png file in your image editor, you can see how many palettes the map preview ended up with:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_2_palettes.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_2_palettes.png)
+</details>
+
+My image ended up with exactly two palettes, which is an ideal situation. I'm going to move the palettes around so none of them get loaded into palette slot `E`. Palette slot `E` is reserved specifically for the colors used for the text that displays the map name. For now, we just want to leave the second palette empty, like so:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_3_palettes.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_3_palettes.png)
+</details>
+
+Remember that you can move whole 16-color palettes to different positions in the png, but you should not rearrange the order of the colors within any individual 16-color palette. The Image to Tiles function sets the colors to very specific positions and you don't want to mess around with that unless you really know what you are doing. It's a pain in the butt!  
+As long as you follow what I do in my screenshots, you should be fine.
+
+Now go back to Tilemap Studio and click on the `Palettes` tab. Here you can see what tiles will use which palettes:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_initial.png)
 
-This is where the instructions diverge based on what behavior you want your map preview to have in game.
-* If your map preview will use `MPS_TYPE_FADE_IN`, follow the instructions in the [Fade In](#fade-in) section.
-* If your map preview will use `MPS_TYPE_BASIC` or MPS_TYPE_CAVE`, follow the instructions in the [No Fade](#no-fade) section.
+We need to change the palette numbers in the tilemap to match the palette slots they will be loaded into. The tiles marked `0` should be changed to `D`. The ones marked `1` should be changed to `F`. Shift clicking acts as a fill tool. Here is what my tilemap looks like after the change:
 
-## Fade In
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_fade_in.png)
+
+If your tiles.png file only has one palette, just change the whole tilemap to the `D` palette.
+
+If your tiles.png file ended up with more than two palettes, you may have to edit your initial image to remove some unique colors or redraw parts of the image so the multiple palettes have to share less colors between them in order to transition smoothly from one palette to another. If you are skilled enough (or masochistic enough) you can try to rearrange some colors so they can be included in the `E` palette. I'll go over the `E` palette in more detail in the [Map Name Text](#map-name-text) section later.
 
 ## No Fade
