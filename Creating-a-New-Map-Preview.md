@@ -71,6 +71,18 @@ The Palette `Format` should be set to `Indexed in tileset image`.
 
 Check the box for `Color 0` and choose what color you want to use for transparency in all of the palettes. The transparent color won't be used in the visible part of the image, so it doesn't really matter. I like to use the color of the tiles that will be off screen in order to minimize the number of unique colors required in the palettes. (The yellow color is `FFFF00`)
 
-All of my Image to Tiles setting look like this now:
+My Image to Tiles window looks like this now:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/image_to_tiles_window_filled.png)
+
+Now click `OK`. You'll get a little alert telling you it was a success. Click `OK` to close it.  
+Now it will display your new tile sheet and tilemap:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles.png)
+
+You may have noticed that the colors of some of the tiles are not correct. This is FINE. The current version of Tilemap Studio (4.0.1) sets all of the tiles in the image to use the first palette for whatever reason. However, as long as you retain the order of the colors in each palette the game will assign them the correct palette and the map preview will show up with the proper colors.
+
+If you click on the `Palettes` tab, you can see which tiles use which palettes:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_initial.png)
+
