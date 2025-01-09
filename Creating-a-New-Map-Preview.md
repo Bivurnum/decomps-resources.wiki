@@ -195,4 +195,6 @@ We need to change the palette numbers in the tilemap to match where we moved the
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_16.png)
 
+Make sure to save your changes.
+
 # Map Name Text
