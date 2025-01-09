@@ -80,9 +80,17 @@ Now it will display your new tile sheet and tilemap:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles.png)
 
-You may have noticed that the colors of some of the tiles are not correct. This is FINE. The current version of Tilemap Studio (4.0.1) sets all of the tiles in the image to use the first palette for whatever reason. However, as long as you retain the order of the colors in each palette the game will assign them the correct palette and the map preview will show up with the proper colors.
+# The Palettes
+You may have noticed that the colors of some of the tiles are not correct. This is FINE. The current version of Tilemap Studio (4.0.1) sets all of the tiles in the image to use the first palette for whatever reason. However, as long as you retain the order of the colors in each palette in the png, the game will assign them the correct palette and the map preview will show up with the proper colors.
 
-If you click on the `Palettes` tab, you can see which tiles use which palettes:
+If you click on the `Palettes` tab, you can see what tiles will use which palettes:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_initial.png)
 
+This is where the instructions diverge based on what behavior you want your map preview to have in game.
+* If your map preview will use `MPS_TYPE_FADE_IN`, follow the instructions in the [Fade In](#fade-in) section.
+* If your map preview will use `MPS_TYPE_BASIC` or MPS_TYPE_CAVE`, follow the instructions in the [No Fade](#no-fade) section.
+
+## Fade In
+
+## No Fade
