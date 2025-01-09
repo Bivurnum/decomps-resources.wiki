@@ -187,4 +187,12 @@ If your tiles.png file ended up with 16 palettes, you may have to edit your init
 
 Make sure to save your changes.
 
+Now go back to Tilemap Studio and click on the `Palettes` tab. Here you can see what tiles will use which palettes:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_15.png)
+
+We need to change the palette numbers in the tilemap to match where we moved them to in the png. Since we moved a palette from the 15<sup>th</sup> position to the 16<sup>th</sup> position, the tiles marked `E` should be changed to `F`. Shift clicking acts as a fill tool. CTRL clicking a tile will replace every tile of that palette with the selected palette. Here is what my tilemap looks like after the change:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_16.png)
+
 # Map Name Text
