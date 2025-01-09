@@ -50,6 +50,17 @@ Now that we have our image, we need to covert it into a tile sheet and generate 
 >   Feel free to contact me on Discord (@Bivurnum) and I will help you generate a tile sheet and tilemap myself if I am available to do so.
 </details>
 
-In Tilemap Studio, we want to use the Image to Tiles feature.
+In Tilemap Studio, we want to use the Image to Tiles feature.  
+Click on `Tools`, then `Image to Tiles...`. Alternatively, you could also click on the little orange portrait icon on the far right, shown in the image below.
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_image_to_tiles.png)
+
+This window will pop up:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/image_to_tiles_window.png)
+
+For the `Input` and `Output` options, click where it says `No file selected` and select the proper files.
+* The `Input` should be the png image you just created.
+* The `Output` should be the location you want the tile sheet and tilemap files to be generated. I recommend making a new folder for your map inside of the ***graphics/map_previews*** folder and setting the `Output` there. The name of the new files can be whatever you want, but if you want to match what is used for the vanilla map previews, I recommend setting the name to "tiles".
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/image_to_tiles_window_filled.png)
