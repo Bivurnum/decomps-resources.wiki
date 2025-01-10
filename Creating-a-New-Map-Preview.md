@@ -363,4 +363,22 @@ Lots of entries.
 
 That's it! Now your new map preview has been added to the game!
 
-Follow the instructions [HERE](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#using-the-map-previews) to add the map preview to a map.
+Follow the instructions [HERE](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#using-the-map-previews) to link the map preview to a map.
+
+Here are some examples of my new Ruins of Alph map preview working in game:
+
+<details>
+    <summary><i>`MPS_FADE_IN`</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_fade.gif)
+</details>
+<details>
+    <summary><i>`MPS_BASIC`</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_basic.gif)
+</details>
+<details>
+    <summary><i>`MPS_CAVE`</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_cave.gif)
+</details>
