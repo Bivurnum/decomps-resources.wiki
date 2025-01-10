@@ -311,7 +311,7 @@ enum PreviewImageId
 };
 ```
 
-Now go to ***src/map_preview_screen.c*** and add filepaths to your new files. You'll need to add three new lines. One for the palette, one for the tiles image, and one for the tilemap. The palette file does not exist yet, but this line of code will tell the compiler to generate a gbapal file from the tiles image. You'll also need to add .4bpp.lz and .bin.lz suffixes to the tiles and tilemap files respectively. That tells the compiler to generate versions of those files that the GBA can read. Here's how I did mine:
+Now go to ***src/map_preview_screen.c*** and add filepaths to your new files. You'll need to add three new lines. One for the palette, one for the tiles image, and one for the tilemap. The palette file does not exist yet, but this line of code will tell the compiler to generate a gbapal file from the tiles image. You'll also need to add .4bpp.lz and .bin.lz suffixes to the tiles and tilemap filepaths respectively. That tells the compiler to generate versions of those files that the GBA can read. Here's how I did mine:
 
 ```diff
 static const u8 sIcefallCaveMapPreviewPalette[] = INCBIN_U8("graphics/map_preview/icefall_cave/tiles.gbapal");
