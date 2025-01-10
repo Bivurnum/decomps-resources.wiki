@@ -132,9 +132,42 @@ For now, we just want to leave the second palette empty, like so:
 Remember that you can move whole 16-color palettes to different positions in the png, but you should not rearrange the order of the colors within any individual 16-color palette. The Image to Tiles function sets the colors to very specific positions and you don't want to mess around with that unless you really know what you are doing. It's a pain in the butt!  
 As long as you follow what I do in my screenshots, you should be fine.
 
+~  ~  ~
+
+While we have the tiles image open, let's take a look at what the very first tile is (the upper left-most one). That first tile needs to be just a blank tile that uses the transparent color. Most often, Image to Tiles won't put a blank tile there, so we will have to rearrange the tiles in the png.  
+Here's how I used the selection tool to drag that text box tile to an empty tile nearby:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/move_tile_before.png)
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/move_tile_after.png)
+
+Make sure that new empty tile uses the transparent color.
+
+Remember to save your changes.
+
+~  ~  ~
+
+Now go back to Tilemap Studio. You'll have to reload your altered tiles image.
+Click `Tileset`, then `Reload`, like so:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_reload.png)
+
+If you had to rearrange your tiles in the png, the image probably changed a bit.  
+Here's what mine looks like after the reload:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles_after_reload.png)
+
+As you can see, the tiles I rearranged in tiles.png have also swapped around in the image. We just need to set them back to how they were before. Just select the tile from the left and shift click to fill those tiles where you want them in the image.
+
+Now they're back how they were:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles.png)
+
 Make sure to save your changes.
 
-Now go back to Tilemap Studio and click on the `Palettes` tab.  
+~  ~  ~
+
+Now click on the `Palettes` tab.  
 Here you can see what tiles will use which palettes:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_initial.png)
@@ -147,6 +180,8 @@ Here is what my tilemap looks like after the change:
 If your tiles.png file only has one palette, just change the whole tilemap to the `D` palette.
 
 If your tiles.png file ended up with more than two palettes, you may have to edit your initial image to remove some unique colors or redraw parts of the image so that multiple palettes have to share fewer colors between them in order to transition smoothly from one palette to another. If you are skilled enough (or masochistic enough) you can try to rearrange some colors so they can be included in the `E` palette. I'll go over the `E` palette in more detail in the [Map Name Text](#map-name-text) section later.
+
+If your tiles.png file ended up with A LOT more than two palettes, you should consider using the `MPS_TYPE_BASIC` behavior for the map preview instead. (If so, click [here](#no-fade) to go to the [No Fade](#no-fade) section.)
 
 Make sure to save your changes.
 
