@@ -21,4 +21,5 @@ Other Guides
 Tutorials
 * [Easily Toggle Different Wild Encounters](https://github.com/Bivurnum/decomps-resources/wiki/Easily-Toggle-Different-Wild-Encounters)
 * [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
-* [follow-me for expansion 1.9](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9-&-1.10)
+* [Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
+* [follow-me for expansion 1.9 & 1.10](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9-&-1.10)
