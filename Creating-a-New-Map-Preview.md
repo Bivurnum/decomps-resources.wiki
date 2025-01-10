@@ -275,3 +275,85 @@ Once again, make sure to save your changes.
 
 # The Code
 Now that we have our files all sorted, it is time to incorporate our new map preview into the code.
+
+First, if you want to adhere to the naming conventions of the other map previews, you can rename the tiles.bin file to tilemap.bin. This isn't strictly necessary, but I find it convenient to keep all of the file names consistent.
+
+Open ***include/map_preview_screen.h*** and add an entry for your new map preview image in the `PreviewImageId` enum, right before `IMG_COUNT`. Name it something unique and representative of the image. I'm adding the preview from HGSS's Ruins of Alph, so I'll name it `IMG_RUINS_OF_ALPH`:
+
+```diff
+enum PreviewImageId
+{
+    IMG_VIRIDIAN_FOREST,
+    IMG_MT_MOON,
+    IMG_DIGLETTS_CAVE,
+    IMG_ROCK_TUNNEL,
+    IMG_POKEMON_TOWER,
+    IMG_SAFARI_ZONE,
+    IMG_SEAFOAM_ISLANDS,
+    IMG_POKEMON_MANSION,
+    IMG_ROCKET_HIDEOUT,
+    IMG_SILPH_CO,
+    IMG_VICTORY_ROAD,
+    IMG_CERULEAN_CAVE,
+    IMG_POWER_PLANT,
+    IMG_MT_EMBER,
+    IMG_ROCKET_WAREHOUSE,
+    IMG_MONEAN_CHAMBER,
+    IMG_DOTTED_HOLE,
+    IMG_BERRY_FOREST,
+    IMG_ICEFALL_CAVE,
+    IMG_LOST_CAVE,
+    IMG_ALTERING_CAVE,
++   IMG_RUINS_OF_ALPH,
+    IMG_COUNT
+};
+```
+
+Now go to ***src/map_preview_screen.c*** and add filepaths to your new files. You'll need to add three new lines. One for the palette, one for the tiles image, and one for the tilemap. The palette file does not exist yet, but this line of code will tell the compiler to generate a gbapal file from the tiles image. You'll also need to add .4bpp.lz and .bin.lz suffixes to the tiles and tilemap files respectively. That tells the compiler to generate versions of those files that the GBA can read. Here's how I did mine:
+
+```diff
+static const u8 sIcefallCaveMapPreviewPalette[] = INCBIN_U8("graphics/map_preview/icefall_cave/tiles.gbapal");
+static const u8 sIcefallCaveMapPreviewTiles[] = INCBIN_U8("graphics/map_preview/icefall_cave/tiles.4bpp.lz");
+static const u8 sIcefallCaveMapPreviewTilemap[] = INCBIN_U8("graphics/map_preview/icefall_cave/tilemap.bin.lz");
+static const u8 sAlteringCaveMapPreviewPalette[] = INCBIN_U8("graphics/map_preview/altering_cave/tiles.gbapal");
+static const u8 sAlteringCaveMapPreviewTiles[] = INCBIN_U8("graphics/map_preview/altering_cave/tiles.4bpp.lz");
+static const u8 sAlteringCaveMapPreviewTilemap[] = INCBIN_U8("graphics/map_preview/altering_cave/tilemap.bin.lz");
++static const u8 sRuinsOfAlphMapPreviewPalette[] = INCBIN_U8("graphics/map_preview/ruins_of_alph/tiles.gbapal");
++static const u8 sRuinsOfAlphMapPreviewTiles[] = INCBIN_U8("graphics/map_preview/ruins_of_alph/tiles.4bpp.lz");
++static const u8 sRuinsOfAlphMapPreviewTilemap[] = INCBIN_U8("graphics/map_preview/ruins_of_alph/tilemap.bin.lz");
+```
+
+Again, the names of things can be whatever you want, but keeping with the existing name convention can help you stay organized and informed. For example, I could replace `sRuinsOfAlphMapPreviewTilemap` with `SmittyWerbenJaegerManJensen` and it would still work just fine. But `sRuinsOfAlphMapPreviewTilemap` is so much more descriptive, I never run the risk of forgetting what its intended use is. Do what feels right to you.
+
+Further down in that same file, you'll need to add a new entry to the VERY END of the `sMapPreviewImageData` struct. The name of the entry (in brackets []) should be the name that you added to the `PreviewImageId` enum in ***map_preview_screen.h***. In my case, it would be `IMG_RUINS_OF_ALPH`. Then you need to list the names of the filepaths we added above. Reference the other entries as needed to get the format right.  
+Here's how I added my `IMG_RUINS_OF_ALPH` entry:
+
+```diff
+static const struct ImageData sMapPreviewImageData[IMG_COUNT] = {
+    [IMG_VIRIDIAN_FOREST] = {
+        .tilesptr = sViridianForestMapPreviewTiles,
+        .tilemapptr = sViridianForestMapPreviewTilemap,
+        .palptr = sViridianForestMapPreviewPalette
+    },
+
+...
+Lots of entries.
+...
+
+    [IMG_ALTERING_CAVE] = {
+        .tilesptr = sAlteringCaveMapPreviewTiles,
+        .tilemapptr = sAlteringCaveMapPreviewTilemap,
+        .palptr = sAlteringCaveMapPreviewPalette
+-   }
++   },
++   [IMG_RUINS_OF_ALPH] = {
++       .tilesptr = sRuinsOfAlphMapPreviewTiles,
++       .tilemapptr = sRuinsOfAlphMapPreviewTilemap,
++       .palptr = sRuinsOfAlphMapPreviewPalette
++   }
+};
+```
+
+That's it! Now your new map preview has been added to the game!
+
+Follow the instructions [HERE](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#using-the-map-previews) to add the map preview to a map.
