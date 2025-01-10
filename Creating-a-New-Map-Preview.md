@@ -7,6 +7,7 @@ This guide will show you how to take a custom image and turn it into a map previ
    * [Fade In](#fade-in)
    * [No Fade](#no-fade)
 * [Map Name Text](#map-name-text)
+* [The Code](#the-code)
 
 # The Image
 I'm not much of an artist myself, so I will leave the design of the image to you. For this demonstration, I have picked out a lovely [preview image](https://bulbapedia.bulbagarden.net/wiki/Location_preview#/media/File:HGSS_Ruins_of_Alph-Day.png) from the HGSS games:
@@ -271,3 +272,6 @@ Here is what it will look like if I use `MPS_TYPE_BASIC` or `MPS_TYPE_CAVE`:
 </details>
 
 Once again, make sure to save your changes.
+
+# The Code
+Now that we have our files all sorted, it is time to incorporate our new map preview into the code.
