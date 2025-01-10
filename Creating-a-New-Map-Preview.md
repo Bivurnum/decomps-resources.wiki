@@ -93,7 +93,7 @@ Now it will display your new tile sheet and tilemap:
 # The Palettes
 You may have noticed that the colors of some of the tiles are not correct. This is FINE. The current version of Tilemap Studio (4.0.1) sets all of the pixels in the tiles.png file to use the first palette for whatever reason. However, as long as you retain the order of the colors in each palette in the png, the game will assign them the correct palette and the map preview will show up with the proper colors.
 
-Only three palettes can be loaded into the game for the tiles.png image to utilize if you use `MPS_TYPE_FADE_IN` as the map preview behavior. Otherwise, the map preview can take advantage of all 16 palette slots.
+If you use `MPS_TYPE_FADE_IN` as the map preview behavior, only three palettes can be loaded into the game for the tiles.png image to utilize. Otherwise, the map preview can take advantage of all 16 palette slots.
 
 An overview of the map preview behavior types can be found [here](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type).
 
