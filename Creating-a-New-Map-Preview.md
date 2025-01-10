@@ -241,7 +241,7 @@ Here is what the final palettes will look like in my Ruins of Alph tiles.png ima
 <details>
     <summary><i>Aseprite:</i></summary>
 
->   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_complete_pal.png)
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_complete_pal_fade.png)
 </details>
 <details>
     <summary><i>Graphics Gale:</i></summary>
@@ -254,7 +254,7 @@ Here is what it will look like if I don't use `MPS_TYPE_FADE_IN`:
 <details>
     <summary><i>Aseprite:</i></summary>
 
->   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_complete_pal_fade.png)
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_complete_pal.png)
 </details>
 <details>
     <summary><i>Graphics Gale:</i></summary>
