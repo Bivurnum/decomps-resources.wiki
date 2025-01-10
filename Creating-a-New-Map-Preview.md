@@ -1,4 +1,4 @@
-This guide will show you how to take a custom image and turn it into a map preview for use with my [frlg-map-previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews) feature branch for pokeemerald projects. The instructions given here are specific to my feature, but a lot of what I cover can be generally useful. I'll be as comprehensive as I can with the relevant mechanics.
+This guide will show you how to take a custom image and turn it into a map preview for use with my [frlg-map-previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews) feature branch for pokeemerald projects. The instructions given here are specific to my feature, but a lot of what I cover can be generally useful. I'll be as comprehensive as I can with the relevant mechanics. I also provide example images from both Aseprite and Graphics Gale for the convenience of more users.
 
 # The Image
 I'm not much of an artist myself, so I will leave the design of the image to you. For this demonstration, I have picked out a lovely [preview image](https://bulbapedia.bulbagarden.net/wiki/Location_preview#/media/File:HGSS_Ruins_of_Alph-Day.png) from the HGSS games:
@@ -198,3 +198,10 @@ We need to change the palette numbers in the tilemap to match where we moved the
 Make sure to save your changes.
 
 # Map Name Text
+Palette `E`, the one that is loaded into the second to last palette slot, is the one that the game uses for text and text boxes (not to be confused with the borders around the text boxes). While the palette is comprised of 16 colors, we are only concerned with 3 of them:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/numbered_palette.png)
+
+* Color `1` (Red): Used for the text box itself. This is what the text gets printed on top of.
+* Color `3` (Green): Used for the shadow of the characters of text.
+* Color `4` (Blue): Used for the text itself.
