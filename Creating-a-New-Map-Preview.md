@@ -115,7 +115,8 @@ Because the map preview will fade into the overworld map, the map preview palett
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_2_palettes.png)
 </details>
 
-My image ended up with exactly two palettes, which is an ideal situation. I'm going to move the palettes around so none of them get loaded into palette slot `E`. Palette slot `E` is reserved specifically for the colors used for the text that displays the map name. For now, we just want to leave the second palette empty, like so:
+My image ended up with exactly two palettes, which is an ideal situation. I'm going to move the palettes around so none of them get loaded into palette slot `E`. Palette slot `E` is reserved specifically for the colors used for the text that displays the map name.  
+For now, we just want to leave the second palette empty, like so:
 
 <details>
     <summary><i>Aseprite:</i></summary>
@@ -133,11 +134,13 @@ As long as you follow what I do in my screenshots, you should be fine.
 
 Make sure to save your changes.
 
-Now go back to Tilemap Studio and click on the `Palettes` tab. Here you can see what tiles will use which palettes:
+Now go back to Tilemap Studio and click on the `Palettes` tab.  
+Here you can see what tiles will use which palettes:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_initial.png)
 
-We need to change the palette numbers in the tilemap to match the palette slots they will be loaded into. The tiles marked `0` should be changed to `D`. The ones marked `1` should be changed to `F`. Shift clicking acts as a fill tool. Here is what my tilemap looks like after the change:
+We need to change the palette numbers in the tilemap to match the palette slots they will be loaded into. The tiles marked `0` should be changed to `D`. The ones marked `1` should be changed to `F`. Shift clicking acts as a fill tool.  
+Here is what my tilemap looks like after the change:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_fade_in.png)
 
@@ -206,7 +209,8 @@ Now go back to Tilemap Studio and click on the `Palettes` tab. Here you can see 
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_15.png)
 
-We need to change the palette numbers in the tilemap to match where we moved them to in the png. Since we moved a palette from the 15<sup>th</sup> position to the 16<sup>th</sup> position, the tiles marked `E` should be changed to `F`. Shift clicking acts as a fill tool. CTRL clicking a tile will replace every tile of that palette with the selected palette. Here is what my tilemap looks like after the change:
+We need to change the palette numbers in the tilemap to match where we moved them to in the png. Since we moved a palette from the 15<sup>th</sup> position to the 16<sup>th</sup> position, the tiles marked `E` should be changed to `F`. Shift clicking acts as a fill tool. CTRL clicking a tile will replace every tile of that palette with the selected palette.  
+Here is what my tilemap looks like after the change:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_16.png)
 
@@ -311,7 +315,8 @@ enum PreviewImageId
 };
 ```
 
-Now go to ***src/map_preview_screen.c*** and add filepaths to your new files. You'll need to add three new lines. One for the palette, one for the tiles image, and one for the tilemap. The palette file does not exist yet, but this line of code will tell the compiler to generate a gbapal file from the tiles image. You'll also need to add .4bpp.lz and .bin.lz suffixes to the tiles and tilemap filepaths respectively. That tells the compiler to generate versions of those files that the GBA can read. Here's how I did mine:
+Now go to ***src/map_preview_screen.c*** and add filepaths to your new files. You'll need to add three new lines. One for the palette, one for the tiles image, and one for the tilemap. The palette file does not exist yet, but this line of code will tell the compiler to generate a gbapal file from the tiles image. You'll also need to add .4bpp.lz and .bin.lz suffixes to the tiles and tilemap filepaths respectively. That tells the compiler to generate versions of those files that the GBA can read.  
+Here's how I did mine:
 
 ```diff
 static const u8 sIcefallCaveMapPreviewPalette[] = INCBIN_U8("graphics/map_preview/icefall_cave/tiles.gbapal");
