@@ -99,7 +99,7 @@ An overview of the map preview behavior types can be found [here](https://github
 
 This is where the instructions diverge based on what behavior you want your map preview to have in game.
 * If your map preview will use `MPS_TYPE_FADE_IN`, follow the instructions in the [Fade In](#fade-in) section.
-* If your map preview will use `MPS_TYPE_BASIC` or `MPS_TYPE_CAVE`, skip to the [No Fade](#no-fade) section and follow the instructions there.
+* If your map preview will use `MPS_TYPE_BASIC` or `MPS_TYPE_CAVE`, skip to the [No Fade](#no-fade) section and follow the instructions there instead.
 
 ## Fade In
 Because the map preview will fade into the overworld map, the map preview palettes will be loaded into palette slots that don't interfere with the overworld palettes. Specifically, they will be loaded into slots `D`, `E`, and `F`. So, we need to change the palettes in the tilemap to match. If you open the new tiles.png file in your image editor, you can see how many palettes the map preview ended up with:
