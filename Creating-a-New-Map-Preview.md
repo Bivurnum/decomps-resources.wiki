@@ -165,7 +165,9 @@ If you open the new tiles.png file in your image editor, you can see how many pa
 
 If your image has 14 palettes or less, you can [CLICK HERE](#map-name-text) to move to the next section. My image ended up with two palettes, which is a small enough number that I wouldn't have to do anything else in this section.
 
-If your image has 15 or 16 palettes, continue with this section. 
+If your image has 15 or 16 palettes, continue with this section.
+
+~  ~  ~
 
 I'm going to show you a different example that ended up with 15 palettes:
 
