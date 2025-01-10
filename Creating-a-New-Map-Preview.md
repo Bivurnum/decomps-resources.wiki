@@ -205,3 +205,5 @@ Palette `E`, the one that is loaded into the second to last palette slot, is the
 * Color `1` (Red): Used for the text box itself. This is what the text gets printed on top of.
 * Color `3` (Green): Used for the shadow of the characters of text.
 * Color `4` (Blue): Used for the text itself.
+
+The rest of the colors in this palette can be used like normal (other than the transparent color (0). This means you can use the unused portion as a sort of 16<sup>th</sup> palette for your map preview image. This takes further skill and knowledge than I will be covering in this guide, but if you can get the colors to line up with the pixels properly, you'll have that much more versatility with the image.
