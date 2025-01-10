@@ -7,7 +7,7 @@ I'm not much of an artist myself, so I will leave the design of the image to you
 
 The GBA display is exactly 240x160 pixels, so if your base image is larger than that you will have to crop it to fit. My image is a little too wide, so I'll have to trim it down. I also want to incorporate the cinematic black bars, like they used in the FRLG games, so I'll have to trim quite a bit off of the top and bottom as well.
 
-I have created a template image that is an exact copy of the FRLG map preview, including the black bars and text box. You can find the image [here](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/blob/main/Other/Bivurnum/map_preview_template.png). Feel free to use it for your own previews:
+I have created a template image that is an exact copy of the FRLG map preview, including the black bars and text box. You can find the image in the ***graphics/map_previews*** folder. Feel free to use it for your own previews:
 
 ![](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/blob/main/Other/Bivurnum/map_preview_template.png)
 
@@ -198,6 +198,14 @@ We need to change the palette numbers in the tilemap to match where we moved the
 Make sure to save your changes.
 
 # Map Name Text
+The current map's name will be printed in a text box in the upper left corner of the screen. The FRLG template I used earlier shows the exact area of the image that the text box will take up (104x24 pixels, directly in the corner).
+
+If the map's name is longer than the standard text box size, the text box's width will automatically be extended by an extra 72 pixels. I have another FRLG template image that conforms to this larger size. You can find it in the ***graphics/map_previews*** folder.
+
+The map name being loaded in separately from the image allows you to use the same map preview image for multiple different maps.
+
+~  ~  ~
+
 Palette `E`, the one that is loaded into the second to last palette slot, is the one that the game uses for text and text boxes (not to be confused with the borders around the text boxes). While the palette is comprised of 16 colors, we are only concerned with 3 of them:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/numbered_palette.png)
@@ -219,5 +227,7 @@ And here is the same map name text, but with the colors drastically changed:
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/map_name_vivid_pal.png)
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/map_name_vivid.png)
+
+Keep in mind that this palette needs to be in the 15<sup>th</sup> slot of tiles.png, unless you are using `MPS_TYPE_FADE_IN`. In that case, you should put it in the second slot instead.
 
 The rest of the colors in this palette can be used like normal (other than the transparent color `0`). This means you can utilize the unused portion as a sort of partial 16<sup>th</sup> palette for your map preview image. This takes further skill and knowledge than I will be covering in this guide, but if you can get the colors to line up with the pixels properly, you'll have that much more versatility with the image.
