@@ -159,7 +159,7 @@ Here's what mine looks like after the reload:
 
 As you can see, the tiles I rearranged in tiles.png have also swapped around in the image. We just need to set them back to how they were before. Just select the tile from the left and shift click to fill those tiles where you want them in the image.
 
-Now they're back how they were:
+Now they're back to how they were:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles.png)
 
