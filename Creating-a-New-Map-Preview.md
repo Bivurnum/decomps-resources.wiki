@@ -86,9 +86,11 @@ You may have noticed that the colors of some of the tiles are not correct. This 
 
 Only three palettes can be loaded into the game for the tiles.png image to utilize if you use `MPS_TYPE_FADE_IN` as the map preview behavior. Otherwise, the map preview can take advantage of all 16 palette slots.
 
+An overview of the map preview behavior types can be found [here](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type).
+
 This is where the instructions diverge based on what behavior you want your map preview to have in game.
-* If your map preview will use [`MPS_TYPE_FADE_IN`](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type), follow the instructions in the [Fade In](#fade-in) section.
-* If your map preview will use [`MPS_TYPE_BASIC`](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type) or [`MPS_TYPE_CAVE`](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type), follow the instructions in the [No Fade](#no-fade) section.
+* If your map preview will use `MPS_TYPE_FADE_IN`, follow the instructions in the [Fade In](#fade-in) section.
+* If your map preview will use `MPS_TYPE_BASIC` or `MPS_TYPE_CAVE`, skip to the [No Fade](#no-fade) section and follow the instructions there.
 
 ## Fade In
 Because the map preview will fade into the overworld map, the map preview palettes will be loaded into palette slots that don't interfere with the overworld palettes. Specifically, they will be loaded into slots `D`, `E`, and `F`. So, we need to change the palettes in the tilemap to match. If you open the new tiles.png file in your image editor, you can see how many palettes the map preview ended up with:
@@ -230,6 +232,32 @@ And here is the same map name text, but with the colors drastically changed:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/map_name_vivid.png)
 
+The rest of the colors in this palette can be used like normal (other than the transparent color `0`). This means you can utilize the unused portion as a sort of partial 16<sup>th</sup> palette for your map preview image. This takes further skill and knowledge than I will be covering in this guide, but if you can get the colors to line up with the pixels properly, you'll have that much more versatility with the image.
+
 Keep in mind that this palette needs to be in the 15<sup>th</sup> slot of tiles.png, unless you are using `MPS_TYPE_FADE_IN`. In that case, you should put it in the second slot instead.
 
-The rest of the colors in this palette can be used like normal (other than the transparent color `0`). This means you can utilize the unused portion as a sort of partial 16<sup>th</sup> palette for your map preview image. This takes further skill and knowledge than I will be covering in this guide, but if you can get the colors to line up with the pixels properly, you'll have that much more versatility with the image.
+Here is what the final palettes will look like in my Ruins of Alph tiles.png image if I use `MPS_TYPE_FADE_IN`:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_complete_pal_fade.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_complete_pal_fade.png)
+</details>
+
+Here is what it will look like if I don't use `MPS_TYPE_FADE_IN`:
+
+<details>
+    <summary><i>Aseprite:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/aseprite_complete_pal.png)
+</details>
+<details>
+    <summary><i>Graphics Gale:</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_complete_pal.png)
+</details>
