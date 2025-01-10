@@ -1,5 +1,13 @@
 This guide will show you how to take a custom image and turn it into a map preview for use with my [frlg-map-previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews) feature branch for pokeemerald projects. The instructions given here are specific to my feature, but a lot of what I cover can be generally useful. I'll be as comprehensive as I can with the relevant mechanics. I also provide example images from both Aseprite and Graphics Gale for the convenience of more users.
 
+## Contents
+* [The Image](#the-image)
+* [The Tilemap](#the-tilemap)
+* [The Palettes](#the-palettes)
+   * [Fade In](#fade-in)
+   * [No Fade](#no-fade)
+* [Map Name Text](#map-name-text)
+
 # The Image
 I'm not much of an artist myself, so I will leave the design of the image to you. For this demonstration, I have picked out a lovely [preview image](https://bulbapedia.bulbagarden.net/wiki/Location_preview#/media/File:HGSS_Ruins_of_Alph-Day.png) from the HGSS games:
 
@@ -249,7 +257,7 @@ Here is what the final palettes will look like in my Ruins of Alph tiles.png ima
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_complete_pal_fade.png)
 </details>
 
-Here is what it will look like if I don't use `MPS_TYPE_FADE_IN`:
+Here is what it will look like if I use `MPS_TYPE_BASIC` or `MPS_TYPE_CAVE`:
 
 <details>
     <summary><i>Aseprite:</i></summary>
@@ -261,3 +269,5 @@ Here is what it will look like if I don't use `MPS_TYPE_FADE_IN`:
 
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/gale_complete_pal.png)
 </details>
+
+Once again, make sure to save your changes.
