@@ -49,6 +49,22 @@ Then, you will go to ***src/map_preview_screen.c*** and add a new section in the
   * `MPS_TYPE_BASIC` will show the map preview, then fade to black before loading into the new map.
   * `MPS_TYPE_FADE_IN` will fade the map preview into the new map (see the [gif at the top of this page](#mps-fade-in-gif) for example).
   * `MPS_TYPE_CAVE` will perform the warp animation for entering a cave at the end of the map preview, before the map is loaded in.
+<details>
+    <summary><i>MPS_BASIC example</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_basic.gif)
+</details>
+<details>
+    <summary><i>MPS_FADE_IN example</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_fade.gif)
+</details>
+<details>
+    <summary><i>MPS_CAVE example</i></summary>
+
+>   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_cave.gif)
+</details>
+
 * `flagId` is just the name of the flag you want to set when visiting this map for the first time. The flag state determines how long the map preview will last on screen; it gets a shorter duration if the player has been to that map before. A lot of Emerald maps already have associated flags, but Petalburg Woods does not have one by default, so I repurposed one of the unused flags for use in this example. If you don't want to use a flag, you can enter `MPS_FLAG_NULL` here and the duration will have its own custom value (this can be adjusted in the configs in ***include/map_preview_screen.h***).
 * `image` is the image you'd like to use for the preview screen. The full list of options can be found in ***include/map_preview_screen.h*** under `PreviewImageId`.
 
@@ -70,3 +86,9 @@ In the ***include/map_preview_screen.h*** file, there are a few configs you can 
 
 ### Notes
 * Keep in mind that ON_FRAME mapscripts may not play nice with the `MPS_TYPE_FADE_IN` map previews due to the mapscript running before the map preview screen has fully faded out. You could use `MPS_TYPE_BASIC` or the `mappreview` script macro to get around this.
+* `MPS_TYPE_FADE_IN` does not work properly if the map has any of these weather types (use `MPS_TYPE_BASIC` for the map preview instead):
+   * `WEATHER_SUNNY_CLOUDS`
+   * `WEATHER_FOG_HORIZONTAL`
+   * `WEATHER_FOG_DIAGONAL`
+   * `WEATHER_UNDERWATER`
+   * `WEATHER_UNDERWATER_BUBBLES`
