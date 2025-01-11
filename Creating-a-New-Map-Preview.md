@@ -72,9 +72,11 @@ For the `Input` and `Output` options, click where it says `No file selected` and
 * The `Input` should be the png image you just created.
 * The `Output` should be the location you want the tile sheet and tilemap files to be generated. I recommend making a new folder for your map inside of the ***graphics/map_previews*** folder and setting the `Output` there. The name of the new files can be whatever you want, but if you want to match what is used for the vanilla map previews, I recommend setting the name to "tiles".
 
-If you want, you can check the box that says `Avoid extra blank tiles at the end`. That will make the tile sheet only contain tiles that are used in the image, saving a tiny bit of space. However, it is not strictly necessary and I will not be using it in this example. Just keep in mind that it might alter the dimensions of the tiles image to be different than my example, but it will still work properly. Leaving it unchecked will just include a handful of blank tiles at the bottom of the image. No big deal.
+If you want, you can check the box that says `Avoid extra blank tiles at the end`. That will make the tile sheet only contain tiles that are used in the image, saving a tiny bit of space. However, it is not strictly necessary and I will not be using it in this example. Just keep in mind that it might alter the dimensions of the tiles image to be different than my example, but it will still work properly. Leaving it unchecked might just include a handful of blank tiles at the bottom of the image. No big deal.
 
 The Tilemap `Format` should be set to `GBA tiles + 4bpp palettes`.
+
+Check the box for `Blank tiles use ID` and set its value to `000`.
 
 The Palette `Format` should be set to `Indexed in tileset image`.
 
@@ -95,7 +97,8 @@ You may have noticed that the colors of some of the tiles are not correct. This 
 
 If you use `MPS_TYPE_FADE_IN` as the map preview behavior, only three palettes can be loaded into the game for the tiles.png image to utilize. Otherwise, the map preview can take advantage of all 16 palette slots.
 
-An overview of the map preview behavior types can be found [here](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type).
+An overview of the map preview behavior types can be found [here](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#type).  
+There are also visual examples of each type at the [bottom of this guide](#mps-type-examples).
 
 This is where the instructions diverge based on what behavior you want your map preview to have in game.
 * If your map preview will use `MPS_TYPE_FADE_IN`, follow the instructions in the [Fade In](#fade-in) section.
@@ -132,42 +135,9 @@ For now, we just want to leave the second palette empty, like so:
 Remember that you can move whole 16-color palettes to different positions in the png, but you should not rearrange the order of the colors within any individual 16-color palette. The Image to Tiles function sets the colors to very specific positions and you don't want to mess around with that unless you really know what you are doing. It's a pain in the butt!  
 As long as you follow what I do in my screenshots, you should be fine.
 
-~  ~  ~
+~ ~ ~
 
-While we have the tiles image open, let's take a look at what the very first tile is (the upper left-most one). That first tile needs to be just a blank tile that uses the transparent color. Most often, Image to Tiles won't put a blank tile there, so we will have to rearrange the tiles in the png.  
-Here's how I used the selection tool to drag that text box tile to an empty tile nearby:
-
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/move_tile_before.png)
-
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/move_tile_after.png)
-
-Make sure that new empty tile uses the transparent color.
-
-Remember to save your changes.
-
-~  ~  ~
-
-Now go back to Tilemap Studio. You'll have to reload your altered tiles image.
-Click `Tileset`, then `Reload`, like so:
-
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_reload.png)
-
-If you had to rearrange your tiles in the png, the image probably changed a bit.  
-Here's what mine looks like after the reload:
-
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles_after_reload.png)
-
-As you can see, the tiles I rearranged in tiles.png have also swapped around in the image. We just need to set them back to how they were before. Just select the tile from the left and shift click to fill those tiles where you want them in the image.
-
-Now they're back to how they were:
-
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_tiles.png)
-
-Make sure to save your changes.
-
-~  ~  ~
-
-Now click on the `Palettes` tab.  
+Now go back to Tilemap Studio and click on the `Palettes` tab.  
 Here you can see what tiles will use which palettes:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_initial.png)
@@ -205,7 +175,7 @@ If your image has 14 palettes or less, you can [CLICK HERE](#map-name-text) to m
 
 If your image has 15 or 16 palettes, continue with this section.
 
-~  ~  ~
+~ ~ ~
 
 I'm going to show you a different example that ended up with 15 palettes:
 
@@ -240,6 +210,8 @@ If your tiles.png file ended up with 16 palettes, you may have to edit your init
 
 Make sure to save your changes.
 
+~ ~ ~
+
 Now go back to Tilemap Studio and click on the `Palettes` tab. Here you can see what tiles will use which palettes:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/create_a_map_preview/TS_palettes_15.png)
@@ -258,7 +230,7 @@ If the map's name is longer than the standard text box size, the text box's widt
 
 The map name being loaded in separately from the image allows you to use the same map preview image for multiple different maps.
 
-~  ~  ~
+~ ~ ~
 
 Palette `E`, the one that is loaded into the second to last palette slot, is the one that the game uses for text and text boxes (not to be confused with the borders around the text boxes). While the palette is comprised of 16 colors, we are only concerned with 3 of them:
 
@@ -400,7 +372,8 @@ That's it! Now your new map preview has been added to the game!
 
 Follow the instructions [HERE](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews#using-the-map-previews) to link the map preview to a map.
 
-Here are some examples of my new Ruins of Alph map preview working in game:
+Here are some in-game examples of my new Ruins of Alph map preview with each behavior type:
+<a name="mps-type-examples"></a>
 
 <details>
     <summary><i>MPS_FADE_IN</i></summary>
