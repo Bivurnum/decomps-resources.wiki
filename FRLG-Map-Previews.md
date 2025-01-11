@@ -86,7 +86,7 @@ In the ***include/map_preview_screen.h*** file, there are a few configs you can 
 
 ### Notes
 * Keep in mind that ON_FRAME mapscripts may not play nice with the `MPS_TYPE_FADE_IN` map previews due to the mapscript running before the map preview screen has fully faded out. You could use `MPS_TYPE_BASIC` or the `mappreview` script macro to get around this.
-* `MPS_TYPE_FADE_IN` does not work properly if the map has any of these weather types (use `MPS_TYPE_BASIC` for the map preview instead):
+* `MPS_TYPE_FADE_IN` does not work properly if the map has any of the following weather types. (You can use `MPS_TYPE_BASIC` for the map preview instead.)
    * `WEATHER_SUNNY_CLOUDS`
    * `WEATHER_FOG_HORIZONTAL`
    * `WEATHER_FOG_DIAGONAL`
