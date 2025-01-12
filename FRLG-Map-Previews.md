@@ -24,7 +24,7 @@ I implemented FireRed's map preview screen feature in pokeemerald and pokeemeral
 >
 >   Enter the following commands into the console:  
 >   `git remote add Biv-expansion https://github.com/Bivurnum/pokeemerald-expansion`  
->   `git pull Biv-expansion frlg-map-previews`
+>   `git pull Biv-expansion map-previews`
 >
 >   Or, if you want to apply the changes manually, you can find the comparison with all of my changes here:  
 >   [https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.10.0...Bivurnum:pokeemerald:map-previews-expansion](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.10.0...Bivurnum:pokeemerald:map-previews-expansion)
