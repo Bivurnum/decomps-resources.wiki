@@ -7,27 +7,27 @@ I implemented FireRed's map preview screen feature in pokeemerald and pokeemeral
 <details>
     <summary><i>Basic merge instructions:</i></summary>
 
->   The repo can be found here: [https://github.com/Bivurnum/pokeemerald/tree/frlg-map-previews](https://github.com/Bivurnum/pokeemerald/tree/frlg-map-previews)
+>   The repo can be found here: [https://github.com/Bivurnum/pokeemerald/tree/map-previews](https://github.com/Bivurnum/pokeemerald/tree/map-previews)
 >
 >   Enter the following commands into the console:  
 >   `git remote add Bivurnum https://github.com/Bivurnum/pokeemerald`  
->   `git pull Bivurnum frlg-map-previews`
+>   `git pull Bivurnum map-previews`
 >
 >   Or, if you want to apply the changes manually, you can find the comparison with all of my changes here:  
->   [https://github.com/pret/pokeemerald/compare/master...Bivurnum:pokeemerald:frlg-map-previews](https://github.com/pret/pokeemerald/compare/master...Bivurnum:pokeemerald:frlg-map-previews)
+>   [https://github.com/Bivurnum/pokeemerald/compare/master...map-previews](https://github.com/Bivurnum/pokeemerald/compare/master...map-previews)
 </details>
 
 <details>
     <summary><i>Merge instructions for expansion 1.9 and 1.10:</i></summary>
 
->   The repo can be found here: [https://github.com/Bivurnum/pokeemerald/tree/map-previews-expansion](https://github.com/Bivurnum/pokeemerald/tree/map-previews-expansion)
+>   The repo can be found here: [https://github.com/Bivurnum/pokeemerald-expansion/tree/map-previews](https://github.com/Bivurnum/pokeemerald-expansion/tree/map-previews)
 >
 >   Enter the following commands into the console:  
 >   `git remote add Biv-expansion https://github.com/Bivurnum/pokeemerald-expansion`  
 >   `git pull Biv-expansion map-previews`
 >
 >   Or, if you want to apply the changes manually, you can find the comparison with all of my changes here:  
->   [https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.10.0...Bivurnum:pokeemerald:map-previews-expansion](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.10.0...Bivurnum:pokeemerald:map-previews-expansion)
+>   [https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:map-previews](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:map-previews)
 </details>
 
 Click [here](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview) for a guide on how to create your own map previews.
