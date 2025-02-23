@@ -25,11 +25,11 @@ Here's an example:
 This would turn object number 3 on the current map into a follower, give them access to all following behaviors, run that custom script when the player interacts with them, and adds the Steven battle partner to the follower ([more on this later](#battle-partner)).
 
 ### Follower Flags
-These are required to tell the game what behavior you want the follower to have. They are defined in [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/include/constants/follow_me.h). The second list of flags is the same as the first, but with shortened names to make them easier to type when scripting. The first 7 flags in the list are individual behaviors, whereas the remaining three are bundles of flags. For example, if you use `FM_SURF` in `setfollower`, the follower will be able to Surf behind the player. If you use `FM_ALL_WATER` instead, the follower will be able to Dive and go up Waterfalls in addition to being able to Surf. Feel free to add your own custom bundles of flags to the file to meet your needs.
+These are required to tell the game what behavior you want the follower to have. They are defined in [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/constants/follow_me.h). The second list of flags is the same as the first, but with shortened names to make them easier to type when scripting. The first 7 flags in the list are individual behaviors, whereas the remaining three are bundles of flags. For example, if you use `FM_SURF` in `setfollower`, the follower will be able to Surf behind the player. If you use `FM_ALL_WATER` instead, the follower will be able to Dive and go up Waterfalls in addition to being able to Surf. Feel free to add your own custom bundles of flags to the file to meet your needs.
 
 Keep in mind that certain flags should only be used if the object has the unique animation frames associated with that flag. For example, if you use `FM_RUNNING`, but the object does not have frames specifically for a running animation, their movements will be very buggy whenever the player runs. However, if you do not use the `FM_RUNNING` flag, that same object will simply use their regular walking animation frames, just sped up.
 
-To make sure the follower uses the correct animation frames, you should add an entry to `gFollowerAlternateSprites` in [src/follow_me.c](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/src/follow_me.c#L72). Only do this if your object has distinct animation frames for different behaviors (running, biking, surfing, etc). Follow the templates for May or Brendan that already exist there.
+To make sure the follower uses the correct animation frames, you should add an entry to `gFollowerAlternateSprites` in [src/follow_me.c](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/src/follow_me.c#L68). Only do this if your object has distinct animation frames for different behaviors (running, biking, surfing, etc). Follow the templates for May or Brendan that already exist there.
 
 ### Follower Movements
 You can use the `applymovement` macro on a follower by using `OBJ_EVENT_ID_FOLLOW_ME` for the object id. This is convenient for making the follower walk off-screen before destroying them. If a follower is not immediately next to the player while the controls aren't locked, the follower will try to take steps to get back into position as the player moves, sometimes walking through impassable areas (like through the middle of buildings).
@@ -43,18 +43,18 @@ You can use the `checkfollower` macro to check whether or not a follow-me follow
 The `destroyfollower` macro acts similarly to `removeobject`. It removes the follower object instantly and sets their flag (if they have one). If you have Pokémon followers enabled, the Pokémon will reappear the next time the player takes a step.
 
 ### Doorway Facing
-By default, the player will turn to face the follower whenever they exit a doorway. In [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/include/constants/follow_me.h), you can toggle `FACE_FOLLOWER_ON_DOOR_EXIT` to FALSE if you want to disable that behavior.
+By default, the player will turn to face the follower whenever they exit a doorway. In [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/constants/follow_me.h), you can toggle `FACE_FOLLOWER_ON_DOOR_EXIT` to FALSE if you want to disable that behavior.
 
 ## Battle Partner
 If you assign a battle partner to the follower, that partner will fight alongside the player in all trainer battles while the follower is present. This turns all battles into multi battles, whether against one opponent or two.
 
-You can use any battle partner that has been defined in [include/constants/battle_partner.h](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/include/constants/battle_partner.h). The partners' information and Pokémon teams can be set in [src/data/battle_partners.party](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/src/data/battle_partners.party).
+You can use any battle partner that has been defined in [include/constants/battle_partner.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/constants/battle_partner.h). The partners' information and Pokémon teams can be set in [src/data/battle_partners.party](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/src/data/battle_partners.party).
 
 To change the battle partner of an existing follower, you can use the `changefollowerbattler` macro with the desired partner ID.
 
 Keep in mind that only the first 3 Pokémon in the player's party will participate in multi battles. The other three party members are temporarily replaced with the partner's Pokémon. This means the last three Pokémon in the player's party will not receive any experience points (even from the EXP Share).
 
-There are a few battle partner configs that you can toggle in [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald/blob/follow-me-expansion/include/constants/follow_me.h):
+There are a few battle partner configs that you can toggle in [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/constants/follow_me.h):
 * `F_FLAG_HEAL_AFTER_FOLLOWER_BATTLE`: The player's party can be automatically healed after every partner battle. Set it to a flag to toggle it on/off with scripts, or set it to `ALWAYS` to have it happen every time.
 * `F_FLAG_PARTNER_WILD_BATTLES`: The battle partner can join the player for wild battles. Set it to a flag to toggle it on/off with scripts, or set it to `ALWAYS` to have it happen every time.
 * `FOLLOWER_WILD_BATTLE_VS_2`: Wild battles with a battle partner default to two wild Pokémon appearing. You can set this to `FALSE` to make only one wild Pokémon appear.
