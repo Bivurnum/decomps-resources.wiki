@@ -50,7 +50,7 @@ If you assign a battle partner to the follower, that partner will fight alongsid
 
 You can use any battle partner that has been defined in [include/constants/battle_partner.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/constants/battle_partner.h). The partners' information and Pokémon teams can be set in [src/data/battle_partners.party](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/src/data/battle_partners.party).
 
-To change the battle partner of an existing follower, you can use the `changefollowerbattler` macro with the desired partner ID.
+To change the battle partner of an existing follower, you can use the `changefollowerbattler` macro with the desired partner ID. If you change the ID to `0`, the follower will not participate in any battles until you change it back to a valid partner ID.
 
 Keep in mind that only the first 3 Pokémon in the player's party will participate in multi battles. The other three party members are temporarily replaced with the partner's Pokémon. This means the last three Pokémon in the player's party will not receive any experience points (even from the EXP Share).
 
