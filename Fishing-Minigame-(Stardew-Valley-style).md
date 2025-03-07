@@ -5,6 +5,12 @@ This feature branch adds a minigame in the style of Stardew Valley's fishing gam
 I urge you to create your own graphics for this. The included graphics are *fine*, but they are just placeholder images. Creating new graphics allows the minigame to feel better integrated into your specific project, as well as making it feel more personalized. That being said, you are also welcome to use the feature as is.
 
 <details>
+    <summary><i>Basic merge instructions:</i></summary>
+
+>   A branch for pret's pokeemerald is coming soon!
+</details>
+
+<details>
     <summary><i>Merge instructions for expansion 1.10.0+:</i></summary>
 
 >   The repo can be found here: [https://github.com/Bivurnum/pokeemerald-expansion/tree/fishing-minigame](https://github.com/Bivurnum/pokeemerald-expansion/tree/fishing-minigame)
@@ -27,6 +33,8 @@ The score meter above the fishing area tells the player how close they are to re
 If the minigame is completed without the Pokémon icon ever being outside the fishing bar, this will be indicated with a unique sound and a small "PERFECT" briefly appearing on screen. In expansion, this is able to increase the chain fishing streak by an extra point.
 
 If the player presses the B button during the minigame, the game will be paused and the player will be asked if they want to let the Pokémon go. Selecting "YES" will immediately end the minigame. Selecting "No" will return to the minigame and unpause.
+
+> Random treasures are planned for the future, but are not yet implemented.
 
 ## Fish Behavior
 Each species of Pokémon can have its own custom behavior for how the icon moves around the fishing area. These behavior values are defined in the `sFishBehavior` array near the top of the fishing_game.c file. The first three members of this array are the default behaviors for each rod type. If a species does not have its own entry in the array, its behavior will use the default entry for the currently used rod type.
@@ -56,6 +64,7 @@ I designed this minigame to be highly customizable. Each of the constants can be
 
 >   * All of the minigame sprites (other than the Pokémon icon) share the same palette. This is to minimize the number of palette slots that the minigame takes up in the overworld.
 >   * The overworld bg image is restricted to using one palette, also to minimize overworld pal slots.
+>   * The overworld UI is added to the bg that the text box uses, not its own separate bg.
 >   * The fishing bar changes colors based on whether the icon is inside it. These exact colors are determined in the `gBarColors` array in the fishing_game.c file.
 </details>
 
