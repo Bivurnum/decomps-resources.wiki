@@ -63,7 +63,7 @@ I designed this minigame to be highly customizable. Each of the constants can be
     <summary><i>Notes for customization:</i></summary>
 
 >   * All of the minigame sprites (other than the Pokémon icon) share the same palette. This is to minimize the number of palette slots that the minigame takes up in the overworld.
->   * The overworld bg image is restricted to using one palette, also to minimize overworld pal slots.
+>   * The overworld UI image is restricted to using one palette, also to minimize overworld pal slots.
 >   * The overworld UI is added to the bg that the text box uses, not its own separate bg.
 >   * The fishing bar changes colors based on whether the icon is inside it. These exact colors are determined in the `gBarColors` array in the fishing_game.c file.
 </details>
