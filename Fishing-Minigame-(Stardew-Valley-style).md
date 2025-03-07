@@ -59,4 +59,6 @@ I designed this minigame to be highly customizable. Each of the constants can be
 >   * The fishing bar changes colors based on whether the icon is inside it. These exact colors are determined in the `gBarColors` array in the fishing_game.c file.
 </details>
 
+Have fun!
+
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_ow_failure.gif)
