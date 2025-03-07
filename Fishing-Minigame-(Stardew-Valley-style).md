@@ -24,7 +24,7 @@ The fishing bar will bounce off of the left edge of the fishing area based on th
 
 The score meter above the fishing area tells the player how close they are to reeling in the Pokémon. The score constantly increases while the Pokémon icon is within the fishing bar. Otherwise, it constantly decreases. If the score meter fills completely, the minigame is considered a success and the battle will begin. If the score meter gets completely depleted, the Pokémon will escape and no battle will occur.
 
-If the minigame is completed without the Pokémon icon ever being outside the fishing bar, this will be indicated with a unique sound and a small "PERFECT" briefly appearing on screen. In expansion, this increases the chain fishing streak by an extra point.
+If the minigame is completed without the Pokémon icon ever being outside the fishing bar, this will be indicated with a unique sound and a small "PERFECT" briefly appearing on screen. In expansion, this is able to increase the chain fishing streak by an extra point.
 
 If the player presses the B button during the minigame, the game will be paused and the player will be asked if they want to let the Pokémon go. Selecting "YES" will immediately end the minigame. Selecting "No" will return to the minigame and unpause.
 
