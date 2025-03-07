@@ -2,8 +2,10 @@
 
 This feature branch adds a minigame in the style of Stardew Valley's fishing game. The game is oriented horizontally to allow for the greatest pixel width for the minigame area.
 
+I urge you to create your own graphics for this. The included graphics are *fine*, but they are just placeholder images. Creating new graphics allows the minigame to feel better integrated into your specific project, as well as making it feel more personalized. That being said, you are also welcome to use the feature as is.
+
 <details>
-    <summary><i>Merge instructions for expansion 1.10+:</i></summary>
+    <summary><i>Merge instructions for expansion 1.10.0+:</i></summary>
 
 >   The repo can be found here: [https://github.com/Bivurnum/pokeemerald-expansion/tree/fishing-minigame](https://github.com/Bivurnum/pokeemerald-expansion/tree/fishing-minigame)
 >
@@ -39,5 +41,22 @@ Each entry in the array has 5 main components:
 * `.delay`: This determines how much delay you want between movements (in number of frames). Set `.min` and `.max` to the minimum and maximum allowed delay values. A random delay amount between the min and max (inclusive) will be chosen at the end of each movement.
 * `.idleMovement`: This determines how active the icon will be during a delay. This presents as a sort of random nudging in random directions. A higher value results in larger nudges.
 
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_ow_failure.gif)
+## Configs and Customization
+Useful configs can be found at the top of the fishing_game.h file. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
+* `MINIGAME_ON_SEPARATE_SCREEN`: This can set the minigame to be played on a separate screen instead of in the overworld. The game does this automatically (regardless of the config) if the minigame assets could not be loaded in the overworld due to sprite/palette limits.
+* `DO_DOTS_GAME_BEFORE_MAIN_GAME`: This determines whether to do the vanilla fishing minigame before the new minigame.
+* `PREVENT_FAILURE_IN_DOTS_GAME`: This determines whether the player is allowed to fail the vanilla minigame before the new minigame.
+* `VAGUE_FISH_FOR_OBSCURED`: If this is set to `TRUE` or if the Pokémon icon could not be properly loaded, the icon will be the vague fish sprite:  
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/vague_fish.gif)
+
+I designed this minigame to be highly customizable. Each of the constants can be easily changed so the game can work within a custom designed UI. I urge you to play around with these values and create your own layout with custom graphics!
+
+<details>
+    <summary><i>Notes for customization:</i></summary>
+
+>   * All of the minigame sprites (other than the Pokémon icon) share the same palette. This is to minimize the number of palette slots that the minigame takes up in the overworld.
+>   * The overworld bg image is restricted to using one palette, also to minimize overworld pal slots.
+>   * The fishing bar changes colors based on whether the icon is inside it. These exact colors are determined in the `gBarColors` array in the fishing_game.c file.
+</details>
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_ow_failure.gif)
