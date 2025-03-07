@@ -18,6 +18,8 @@ This feature branch adds a minigame in the style of Stardew Valley's fishing gam
 ## How it Works
 When the player uses any fishing rod, they will have to play through this minigame in order to start the battle with the hooked Pokémon. The Pokémon's icon will move around along the horizontal fishing area and the goal is to keep the icon within the bounds of the green fishing bar. The fishing bar naturally wants to move to the left. Holding the A button will move the fishing bar to the right. Momentum and physics are applied to the fishing bar, increasing the difficulty and need for strategy.
 
+The fishing bar will bounce off of the left edge of the fishing area based on the current velocity. It does not bounce off the right edge.
+
 The score meter above the fishing area tells the player how close they are to reeling in the Pokémon. The score constantly increases while the Pokémon icon is within the fishing bar. Otherwise, it constantly decreases. If the score meter fills completely, the minigame is considered a success and the battle will begin. If the score meter gets completely depleted, the Pokémon will escape and no battle will occur.
 
 If the minigame is completed without the Pokémon icon ever being outside the fishing bar, this will be indicated with a unique sound and a small "PERFECT" briefly appearing on screen. In expansion, this increases the chain fishing streak by an extra point.
@@ -27,12 +29,15 @@ If the player presses the B button during the minigame, the game will be paused 
 ## Fish Behavior
 Each species of Pokémon can have its own custom behavior for how the icon moves around the fishing area. These behavior values are defined in the `sFishBehavior` array near the top of the fishing_game.c file. The first three members of this array are the default behaviors for each rod type. If a species does not have its own entry in the array, its behavior will use the default entry for the currently used rod type.
 
-Custom behaviors for all of the vanilla Emerald fishing species are already included. You can change/remove these behaviors as you see fit. You can also add as many additional species behaviors as you want.
+Custom behaviors for all of the vanilla Emerald fishing species are already included. You can change/remove these behaviors as you see fit. You can also add as many additional species behaviors as you want.  
 **Any new species entry in the array should be added BELOW the three default behaviors.**
 
 Each entry in the array has 5 main components:
 * `.species`: This is the species constant for the Pokémon you want to have this behavior. You should not have multiple behavior entries for the same species.
-* `.speed`: This determines how fast you want the icon to travel during a movement. `.min` and `.max` are the minimum and maximum allowed speed values. Every movement will choose a random speed between the min and max (inclusive).
+* `.speed`: This determines how fast you want the icon to travel during a movement. Set `.min` and `.max` to the minimum and maximum allowed speed values. Every movement will choose a random speed between the min and max (inclusive).
+* `.distance`: This determines how far you want the icon to travel in a single movement. Set `.min` and `.max` to the minimum and maximum allowed distance values. Every movement will choose a random distance between the min and max (inclusive).
+* `.delay`: This determines how much delay you want between movements (in number of frames). Set `.min` and `.max` to the minimum and maximum allowed delay values. A random delay amount between the min and max (inclusive) will be chosen at the end of each movement.
+* `.idleMovement`: This determines how active the icon will be during a delay. This presents as a sort of random nudging in random directions. A higher value results in larger nudges.
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_ow_failure.gif)
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/vague_fish.gif)
