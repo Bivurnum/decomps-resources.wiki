@@ -19,7 +19,9 @@ I urge you to create your own graphics for this. The included graphics are *fine
 >   `git remote add Biv-expansion https://github.com/Bivurnum/pokeemerald-expansion`  
 >   `git pull Biv-expansion fishing-minigame`
 >
->   Or, if you want to apply the changes manually, you can find the comparison with all of my changes here:  
+>   Any 1.11 merge conflicts should be resolved with "Accept both (current first)".
+>
+>   If you want to apply the changes manually, you can find the comparison with all of my changes here:  
 >   [https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.10.0...Bivurnum:pokeemerald-expansion:fishing-minigame](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.10.0...Bivurnum:pokeemerald-expansion:fishing-minigame)
 </details>
 
