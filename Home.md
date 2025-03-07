@@ -16,12 +16,9 @@
 ## Other Guides
 * [Commonly Used Files](https://github.com/Bivurnum/decomps-resources/wiki/Commonly-Used-Files)
 
-<!-- ## Incomplete Guides -->
-<!-- These guides are still in the process of being written and the information may be incomplete or hard to follow. I still wanted to make them available to people who may find them useful, even in their unfinished states. -->
-<!-- * [Scripting](https://github.com/Bivurnum/decomps-resources/blob/main/wiki_sections/SCRIPTING.md) -->
-
 ## Tutorials
 * [Easily Toggle Different Wild Encounters](https://github.com/Bivurnum/decomps-resources/wiki/Easily-Toggle-Different-Wild-Encounters)
 * [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
 * [Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
 * [follow-me for pokeemerald-expansion](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion)
+* [Fishing Minigame (Stardew Valley style)](https://github.com/Bivurnum/decomps-resources/wiki/Fishing-Minigame-(Stardew-Valley-style))
