@@ -7,7 +7,14 @@ I urge you to create your own graphics for this. The included graphics are *fine
 <details>
     <summary><i>Basic merge instructions:</i></summary>
 
->   A branch for pret's pokeemerald is coming soon!
+>   The repo can be found here: [https://github.com/Bivurnum/pokeemerald/tree/fishing-minigame](https://github.com/Bivurnum/pokeemerald/tree/fishing-minigame)
+>
+>   Enter the following commands into the console:  
+>   `git remote add Bivurnum https://github.com/Bivurnum/pokeemerald`  
+>   `git pull Bivurnum fishing-minigame`
+>
+>   If you want to apply the changes manually, you can find the comparison with all of my changes here:  
+>   [https://github.com/Bivurnum/pokeemerald/compare/master...fishing-minigame](https://github.com/Bivurnum/pokeemerald/compare/master...fishing-minigame)
 </details>
 
 <details>
