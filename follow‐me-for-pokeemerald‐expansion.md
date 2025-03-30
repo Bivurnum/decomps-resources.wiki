@@ -24,6 +24,8 @@ Here's an example:
 `setfollower 3, FOLLOW_ME_ALL, MyScript_Eventscript_CustomFollowerScript, PARTNER_STEVEN`  
 This would turn object number 3 on the current map into a follower, give them access to all following behaviors, run that custom script when the player interacts with them, and adds the Steven battle partner to the follower ([more on this later](#battle-partner)).
 
+The NPC ***MUST*** have an event flag or the NPC will not be hidden properly.
+
 ### Follower Flags
 These are required to tell the game what behavior you want the follower to have. They are defined in [include/constants/follow_me.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/constants/follow_me.h). The second list of flags is the same as the first, but with shortened names to make them easier to type when scripting. The first 7 flags in the list are individual behaviors, whereas the remaining three are bundles of flags. For example, if you use `FM_SURF` in `setfollower`, the follower will be able to Surf behind the player. If you use `FM_ALL_WATER` instead, the follower will be able to Dive and go up Waterfalls in addition to being able to Surf. Feel free to add your own custom bundles of flags to the file to meet your needs.
 
