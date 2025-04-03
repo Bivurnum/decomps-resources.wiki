@@ -4,16 +4,19 @@ I have ported [ghoulslash’s follow-me feature branch](https://github.com/ghoul
 
 To merge the branch into your project, enter these two commands into the console:  
 `git remote add Biv-expansion https://github.com/Bivurnum/pokeemerald-expansion`  
-`git pull Biv-expansion follow-me`
+`git pull Biv-expansion follower-npcs
+`
 
 Or if you want to apply the changes manually, you can find the comparison here:  
-[https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:follow-me](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:follow-me)
+[https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:follower-npcs](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:follower-npcs)
 
 <details>
     <summary><i>Note for merging into expansion 1.10:</i></summary>
 
 >   Any merge conflicts should be able to be resolved by accepting both changes (current first).  
 >   Any files that have been deleted in 1.10 can remain deleted.
+>
+> After merging, you'll also want to toggle `SIDEWAYS_STAIRS_IMPLEMENTED` to TRUE in [include/config/overworld.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/follow-me/include/config/overworld.h)
 </details>
 
 ## How to Use
