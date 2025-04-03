@@ -22,5 +22,5 @@ Tutorials
 * [Easily Toggle Different Wild Encounters](https://github.com/Bivurnum/decomps-resources/wiki/Easily-Toggle-Different-Wild-Encounters)
 * [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
 * [Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
-* [follow-me for pokeemerald-expansion](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion)
+* [follow-me for pokeemerald-expansion](https://github.com/Bivurnum/decomps-resources/wiki/Follower-NPCs-for-pokeemerald%E2%80%90expansion)
 * [Fishing Minigame (Stardew Valley style)](https://github.com/Bivurnum/decomps-resources/wiki/Fishing-Minigame-(Stardew-Valley-style))
