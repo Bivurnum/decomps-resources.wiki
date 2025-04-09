@@ -66,7 +66,7 @@ The default chance that a treasure will appear is 30%, but you can change that v
 
 The list of items that a treasure can contain is defined in the include/fishing_game_treasures.h file. You may change this list however you like. The array can hold many thousands of items if you need it to.
 
-Every treasure picks an "item pool" out of the list of items. The size of this pool can be changed in the configs (`TREASURE_ITEM_POOL_SIZE`). You can assign a var to manually set an offset for the pool to start from (`FISH_VAR_ITEM_RARITY`). For example, if the offset is set to 5, the item pool will contain the set number of items *after* the fifth item in the list (`ITEM_REPEL` through `ITEM_NUGGET` with the default pool size of 14).  
+Every treasure picks an "item pool" out of the list of items. If the minigame is succeeded, the treasure will contain one item chosen from this pool. The size of this pool can be changed in the configs (`TREASURE_ITEM_POOL_SIZE`). You can assign a var to manually set an offset for the pool to start from (`FISH_VAR_ITEM_RARITY`). For example, if the offset is set to 5, the item pool will contain the set number of items *after* the fifth item in the list (`ITEM_REPEL` through `ITEM_NUGGET` with the default pool size of 14).  
 If a var is not set, the offset will be determined by the rod type. The Old Rod's item pool is at the start of the list. The Good Rod's pool's center is at the very middle of the list. The Super Rod's pool is aligned at the very end of the list. 
 Here is a visual to help:
 
