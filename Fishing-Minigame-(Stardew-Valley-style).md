@@ -43,10 +43,8 @@ If the minigame is completed without the Pokémon icon ever being outside the fi
 
 If the player presses the B button during the minigame, the game will be paused and the player will be asked if they want to let the Pokémon go. Selecting "YES" will immediately end the minigame. Selecting "No" will return to the minigame and unpause.
 
-> Random treasures are planned for the future, but are not yet implemented.
-
 ## Fish Behavior
-Each species of Pokémon can have its own custom behavior for how the icon moves around the fishing area. These behavior values are defined in the `sFishBehavior` array near the top of the fishing_game.c file. The first three members of this array are the default behaviors for each rod type. If a species does not have its own entry in the array, its behavior will use the default entry for the currently used rod type.
+Each species of Pokémon can have its own custom behavior for how the icon moves around the fishing area. These behavior values are defined in the  include/fishing_game_species_behavior.h file. The first three members of this array are the default behaviors for each rod type. If a species does not have its own entry in the array, its behavior will use the default entry for the currently used rod type.
 
 Custom behaviors for all of the vanilla Emerald fishing species are already included. You can change/remove these behaviors as you see fit. You can also add as many additional species behaviors as you want.  
 **Any new species entry in the array should be added BELOW the three default behaviors.**
@@ -58,8 +56,25 @@ Each entry in the array has 5 main components:
 * `.delay`: This determines how much delay you want between movements (in number of frames). Set `.min` and `.max` to the minimum and maximum allowed delay values. A random delay amount between the min and max (inclusive) will be chosen at the end of each movement.
 * `.idleMovement`: This determines how active the icon will be during a delay. This presents as a sort of random nudging in random directions. A higher value results in larger nudges.
 
+## Random Treasures
+Every time the minigame is played there is a chance that a random treasure will appear in the fishing area. The treasure has its own score meter that will increase/decrease based on whether it is inside of the fishing bar, just like the fish. If the treasure score meter is filled all the way, the treasure will be "hooked" and the player will obtain the item inside after the battle (whether defeated or ran away). The treasure will be lost if the fish gets away or the minigame is quit.
+
+The default chance that a treasure will appear is 30%, but you can change that value directly in the configs (`DEFAULT_TREASURE_CHANCE`). You can also tie the chance to a var in the configs, so you can change it at will through scripting (`FISH_VAR_TREASURE_CHANCE`).
+
+The list of items that a treasure can contain is defined in the include/fishing_game_treasures.h file. You may change this list however you like. The array can hold many thousands of items if you need it to.
+
+Every treasure picks an "item pool" out of the list of items. The size of this pool can be changed in the configs (`TREASURE_ITEM_POOL_SIZE`). You can assign a var to manually set an offset for the pool to start from (`FISH_VAR_ITEM_RARITY`). For example, if the offset is set to 5, the item pool will contain the set number of items *after* the fifth item in the list (`ITEM_REPEL` through `ITEM_NUGGET` with the default pool size of 14).  
+If a var is not set, the offset will be determined by the rod type. The Old Rod's item pool is at the start of the list. The Good Rod's pool's center is at the very middle of the list. The Super Rod's pool is aligned at the very end of the list. 
+Here is a visual to help:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/fishing_minigame/fishing_treasure_pools.png)
+
+As you can see, each of the three item pools is the exact same size, just with different offsets. They can even overlap. Even if the pool size changes, the general pool offsets for the different rods will remain the same.
+
+There is a config (`TREASURE_ITEM_COMMON_WEIGHT`) that determines how likely it is that the treasure item will be chosen from the first half of the current pool, meaning the possible items will be limited to the more common ones. The default is set to `50`, which means the rarer items in the pool will only be available 50% of the time. This is meant to make the rare items that much more difficult to obtain. You can set this value to `0` to disable the feature.
+
 ## Configs and Customization
-Useful configs can be found at the top of the fishing_game.h file. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
+Useful configs can be found at the top of the include/fishing_game.h file. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
 * `MINIGAME_ON_SEPARATE_SCREEN`: This can set the minigame to be played on a separate screen instead of in the overworld. The game does this automatically (regardless of the config) if the minigame assets could not be loaded in the overworld due to sprite/palette limits.
 * `DO_DOTS_GAME_BEFORE_MAIN_GAME`: This determines whether to do the vanilla fishing minigame before the new minigame.
 * `PREVENT_FAILURE_IN_DOTS_GAME`: This determines whether the player is allowed to fail the vanilla minigame before the new minigame.
