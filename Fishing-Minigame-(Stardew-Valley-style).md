@@ -57,6 +57,9 @@ Each entry in the array has 5 main components:
 * `.idleMovement`: This determines how active the icon will be during a delay. This presents as a sort of random nudging in random directions. A higher value results in larger nudges.
 
 ## Random Treasures
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_treasure_example.gif)
+
 Every time the minigame is played there is a chance that a random treasure will appear in the fishing area. The treasure has its own score meter that will increase/decrease based on whether it is inside of the fishing bar, just like the fish. If the treasure score meter is filled all the way, the treasure will be "hooked" and the player will obtain the item inside after the battle (whether defeated or ran away). The treasure will be lost if the fish gets away or the minigame is quit.
 
 The default chance that a treasure will appear is 30%, but you can change that value directly in the configs (`DEFAULT_TREASURE_CHANCE`). You can also tie the chance to a var in the configs, so you can change it at will through scripting (`FISH_VAR_TREASURE_CHANCE`).
@@ -69,11 +72,9 @@ Here is a visual to help:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/fishing_minigame/fishing_treasure_pools.png)
 
-As you can see, each of the three item pools is the exact same size, just with different offsets. They can even overlap. Even if the pool size changes, the general pool offsets for the different rods will remain the same.
+As you can see, each of the three item pools is the exact same size, just with different offsets. They can even overlap. Even if the pool size changes, the general pool offsets for the different rods will remain the same (beginning, middle, and end).
 
 There is a config (`TREASURE_ITEM_COMMON_WEIGHT`) that determines how likely it is that the treasure item will be chosen from the first half of the current pool, meaning the possible items will be limited to the more common ones. The default is set to `50`, which means the rarer items in the pool will only be available 50% of the time. This is meant to make the rare items that much more difficult to obtain. You can set this value to `0` to disable this functionality.
-
-![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_treasure_example.gif)
 
 ## Configs and Customization
 Useful configs can be found at the top of the include/fishing_game.h file. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
