@@ -5,7 +5,7 @@ This feature branch adds a minigame in the style of Stardew Valley's fishing gam
 I urge you to create your own graphics for this. The included graphics are *fine*, but they are just placeholder images. Creating new graphics allows the minigame to feel better integrated into your specific project, as well as making it feel more personalized. That being said, you are also welcome to use the feature as is.
 
 <details>
-    <summary><i>Basic merge instructions:</i></summary>
+    <summary><i>Merge instructions for pret:</i></summary>
 
 >   The repo can be found here: [https://github.com/Bivurnum/pokeemerald/tree/fishing-minigame](https://github.com/Bivurnum/pokeemerald/tree/fishing-minigame)
 >
