@@ -62,11 +62,11 @@ Each entry in the array has 5 main components:
 
 Every time the minigame is played there is a chance that a random treasure will appear in the fishing area. The treasure has its own score meter that will increase/decrease based on whether it is inside of the fishing bar, just like the fish. If the treasure score meter is filled all the way, the treasure will be "hooked" and the player will obtain the item inside after the battle (whether defeated or ran away). The treasure will be lost if the fish gets away or the minigame is quit.
 
-The default chance that a treasure will appear is 30%, but you can change that value directly in the configs (`DEFAULT_TREASURE_CHANCE`). You can also tie the chance to a var in the configs, so you can change it at will through scripting (`FISH_VAR_TREASURE_CHANCE`).
+The default chance that a treasure will appear is 30%, but you can change that value directly in the constants (`DEFAULT_TREASURE_CHANCE`). You can also tie the chance to a var in the configs, so you can change it at will through scripting (`FG_VAR_TREASURE_CHANCE`).
 
-The list of items that a treasure can contain is defined in the include/fishing_game_treasures.h file. You may change this list however you like. The array can hold many thousands of items if you need it to.
+The list of items that a treasure can contain is defined in the include/fishing_game_treasures.h file. Items should be listed in order of rarity (most common first, rarest last). You may change this list however you like. The array can hold many thousands of items if you need it to.
 
-Every treasure picks an "item pool" out of the list of items. If the minigame is succeeded, the treasure will contain one item chosen from this pool. The size of this pool can be changed in the configs (`TREASURE_ITEM_POOL_SIZE`). You can assign a var to manually set an offset for the pool to start from (`FISH_VAR_ITEM_RARITY`). For example, if the offset is set to 5, the item pool will contain the set number of items *after* the fifth item in the list (`ITEM_REPEL` through `ITEM_NUGGET` with the default pool size of 14).  
+Every treasure picks an "item pool" out of the list of items. If the minigame is succeeded, the treasure will contain one item chosen from this pool. The size of this pool can be changed in the constants (`TREASURE_ITEM_POOL_SIZE`). You can assign a var to manually set an offset for the pool to start from (`FG_VAR_ITEM_RARITY`). For example, if the offset is set to 5, the item pool will contain the set number of items *after* the fifth item in the list (`ITEM_REPEL` through `ITEM_NUGGET` with the default pool size of 14).  
 If a var is not set, the offset will be determined by the rod type. The Old Rod's item pool is at the start of the list. The Good Rod's pool's center is at the very middle of the list. The Super Rod's pool is aligned at the very end of the list. 
 Here is a visual to help:
 
@@ -74,15 +74,17 @@ Here is a visual to help:
 
 As you can see, each of the three item pools is the exact same size, just with different offsets. They can even overlap. Even if the pool size changes, the general pool offsets for the different rods will remain the same (beginning, middle, and end).
 
-There is a config (`TREASURE_ITEM_COMMON_WEIGHT`) that determines how likely it is that the treasure item will be chosen from the first half of the current pool, meaning the possible items will be limited to the more common ones. The default is set to `50`, which means the rarer items in the pool will only be available 50% of the time. This is meant to make the rare items that much more difficult to obtain. You can set this value to `0` to disable this functionality.
+There is a constant (`TREASURE_ITEM_COMMON_WEIGHT`) that determines how likely it is that the treasure item will be chosen from the first half of the current pool, meaning the possible items will be limited to the more common ones. The default is set to `50`, which means the rarer items in the pool will only be available 50% of the time. This is meant to make the rare items that much more difficult to obtain. You can set this value to `0` to disable this functionality.
 
 ## Configs and Customization
-Useful configs can be found at the top of the include/fishing_game.h file. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
-* `MINIGAME_ON_SEPARATE_SCREEN`: This can set the minigame to be played on a separate screen instead of in the overworld. The game does this automatically (regardless of the config) if the minigame assets could not be loaded in the overworld due to sprite/palette limits.
-* `DO_DOTS_GAME_BEFORE_MAIN_GAME`: This determines whether to do the vanilla fishing minigame before the new minigame.
-* `PREVENT_FAILURE_IN_DOTS_GAME`: This determines whether the player is allowed to fail the vanilla minigame before the new minigame.
-* `VAGUE_FISH_FOR_OBSCURED`: If this is set to `TRUE` or if the Pokémon icon could not be properly loaded, the icon will be the vague fish sprite:  
+Configs are defined in include/config/fishing_game.h. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
+* `FG_MINIGAME_ON_SEPARATE_SCREEN`: This can set the minigame to be played on a separate screen instead of in the overworld. The game does this automatically (regardless of the config) if the minigame assets could not be loaded in the overworld due to sprite/palette limits.
+* `FG_DO_DOTS_GAME_BEFORE_MAIN_GAME`: This determines whether to do the vanilla fishing minigame before the new minigame.
+* `FG_PREVENT_FAILURE_IN_DOTS_GAME`: This determines whether the player is allowed to fail the vanilla minigame before the new minigame.
+* `FG_VAGUE_FISH_FOR_OBSCURED`: If this is set to `TRUE` or if the Pokémon icon could not be properly loaded, the icon will be the vague fish sprite:  
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/vague_fish.gif)
+
+Easily changed constants can be found at the top of the include/fishing_game.h file. I mentioned some of them in the section on random treasures, but there are constants for every aspect of the minigame. You can change how fast the score increases or decreases, change the size of the fishing bar for each rod type, change the width of the fish/treasure hitboxes, and more! Each constant is documented with comments in the file itself.
 
 I designed this minigame to be highly customizable. Each of the constants can be easily changed so the game can work within a custom designed UI. I urge you to play around with these values and create your own layout with custom graphics!
 
