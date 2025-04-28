@@ -30,7 +30,7 @@ I implemented FireRed's map preview screen feature in pokeemerald and pokeemeral
 >   [https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:map-previews](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.9.0...Bivurnum:pokeemerald-expansion:map-previews)
 </details>
 
-### [Go to the Guide For Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
+### [Click Here for a Guide to Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
 
 ## Using the Map Previews
 I'll be using an example of adding a map preview to Petalburg Woods for this section.
