@@ -6,7 +6,7 @@
 
 * [**Poryscript**](https://github.com/huderlem/poryscript/blob/master/README.md): This isn't really a program. It's a new scripting language that can be incorporated directly into your project to make scripting easier.
 
-* [**Aseprite**](https://www.aseprite.org/): This is what I recommend for creating/altering most sprites and tilesets. It does cost money (around $20), but it is just a one time purchase and it goes on sale on Steam fairly regularly. It really is the cream of the crop! There is also a free version called [Libresprite](https://libresprite.github.io/#!/) that doesn't have all of the features of Aseprite, but can still be useful. Finally, there is [GraphicsGale](https://graphicsgale.com/us/), which is another free software. This one is a bit older (and uglier), but is still very capable.
+* [**Aseprite**](https://www.aseprite.org/): This is what I recommend for creating/altering most sprites and tilesets. It does cost money (around $20), but it is just a one time purchase and it goes on sale on Steam fairly regularly. It really is the cream of the crop! There is also a free version called [Libresprite](https://libresprite.github.io/#!/) that doesn't have all of the features of Aseprite, but can still be useful. Finally, there is [GraphicsGale](https://graphicsgale.com/us/), which is another free software. This one is a bit older (and uglier), but is still extremely capable.
 
 * [**Tilemap Studio**](https://github.com/Rangi42/tilemap-studio/blob/master/README.md): A tool for working with the decomp tilemaps, like the region map or the title screen.
 
