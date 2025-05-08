@@ -4,7 +4,7 @@
 
 * [**Porymap**](https://github.com/huderlem/porymap/blob/master/README.md): This program is required if you want to change the maps in the game. It also makes it extremely easy to alter the overworld objects (NPCs), wild Pokémon encounter rates, and metatiles.
 
-* [**Poryscript**](https://github.com/huderlem/poryscript/blob/master/README.md): This isn't really a program. It's a new programming language that can be incorporated directly into your project to make scripting easier.
+* [**Poryscript**](https://github.com/huderlem/poryscript/blob/master/README.md): This isn't really a program. It's a new scripting language that can be incorporated directly into your project to make scripting easier.
 
 * [**Aseprite**](https://www.aseprite.org/): This is what I recommend for creating/altering most sprites and tilesets. It does cost money (around $20), but it is just a one time purchase and it goes on sale on Steam fairly regularly. It really is the cream of the crop! There is also a free version called [Libresprite](https://libresprite.github.io/#!/) that doesn't have all of the features of Aseprite, but can still be useful. Finally, there is [GraphicsGale](https://graphicsgale.com/us/), which is another free software. This one is a bit older (and uglier), but is still very capable.
 
