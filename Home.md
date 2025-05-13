@@ -18,6 +18,7 @@
 
 ## Tutorials
 * [Easily Toggle Different Wild Encounters](https://github.com/Bivurnum/decomps-resources/wiki/Easily-Toggle-Different-Wild-Encounters)
+* [Title Screen Easy Fade Colors](https://github.com/Bivurnum/decomps-resources/wiki/Title-Screen-Easy-Fade-Colors)
 * [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
 * [Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
 * [Follower NPCs for pokeemerald-expansion](https://github.com/Bivurnum/decomps-resources/wiki/Follower-NPCs-for-pokeemerald%E2%80%90expansion)
