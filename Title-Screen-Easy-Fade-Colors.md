@@ -83,3 +83,54 @@ static void UpdateLegendaryMarkingColor(u8 frameNum)
    }
 }
 ```
+
+## Changing the Colors
+The only thing you have to edit to change the fade colors are the entries in the `sFadeColors` array. The commented out section is a template for you to easily add more entries to the table.
+
+The `.r`, `.g`, and `.b` values make up the color you want the fade to start from.  
+The `.r2`, `.g2`, and `.b2` values make up the color you want the start color to fade into.  
+The `.colorIndex` value is the index within palette 14 of the color you want to be faded.
+
+For example, the existing entry has the vanilla colors. The starting color is the dark green of Rayquaza's body (0, 9, 12) and the fade color is the yellow (31, 31, 12). The color index within the palette is 15 (the very last color).
+
+If we wanted to change the fade color to magenta, we would change the entry to look like this:
+```C
+    {
+        .r = 0,
+        .g = 9,
+        .b = 12,
+        .r2 = 31,
+        .g2 = 0,
+        .b2 = 31,
+        .colorIndex = 15
+    }
+```
+
+Now the title screen will look like this:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/title_screen_easy_fade_colors/title_screen_fade_magenta.gif)
+
+Now, what if we wanted another color to fade alongside the magenta? We can just add an additional entry to the `sFadeColors` array.
+
+For example, if I wanted Rayquaza's body to start dark blue and fade into the original dark green, I might add an additional entry that looks like this:
+```C
+    {
+        .r = 4,
+        .g = 16,
+        .b = 31,
+        .r2 = 0,
+        .g2 = 9,
+        .b2 = 12,
+        .colorIndex = 11
+    }
+```
+
+Now both colors are fading simultaneously:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/title_screen_easy_fade_colors/title_screen_fade_magenta_and_blue.gif)
+
+You can add as many entries to the array as you need. Here's an example with 15 different colors fading simultaneously:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/title_screen_easy_fade_colors/title_screen_fade_15_colors.gif)
+
+Go crazy!
