@@ -129,6 +129,17 @@ Now both colors are fading simultaneously:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/title_screen_easy_fade_colors/title_screen_fade_magenta_and_blue.gif)
 
+## Color Formats
+It is worth noting that the GBA uses RGB color values between 0 and 31. This is different than the RGB color values that image editors use, which range from 0 to 255.
+
+To convert between them, just divide the color values by 8 and round to the nearest whole number. For example, Rayquaza's dark green body color values in the png are 0, 74, 98. To convert, you would do this:
+
+0 is just 0.  
+74 / 8 = 9.25 -> Rounds to 9.  
+98 / 8 = 11.75 -> Rounds to 12.  
+Thus, 0, 9, 12 in the array.
+
+## Push it to the Limit
 You can add as many entries to the array as you need. Here's an example with 15 different colors fading simultaneously:
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/title_screen_easy_fade_colors/title_screen_fade_15_colors.gif)
