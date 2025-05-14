@@ -85,7 +85,7 @@ static void UpdateLegendaryMarkingColor(u8 frameNum)
 ```
 
 ## Changing the Colors
-The only thing you have to edit to change the fade colors are the entries in the `sFadeColors` array. The commented out section is a template for you to easily add more entries to the table.
+The only thing you have to edit to change the fade colors are the entries in the `sFadeColors` array. The commented out section is a template for you to easily add more entries to the table. Multiple entries should be separated by commas.
 
 The `.r`, `.g`, and `.b` values make up the color you want the fade to start from.  
 The `.r2`, `.g2`, and `.b2` values make up the color you want the start color to fade into.  
