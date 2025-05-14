@@ -4,6 +4,8 @@ On the title screen, the markings on Rayquaza fade between two different colors,
 
 Well, what if we wanted to change it so the markings faded to a color other than yellow? The vanilla code makes this difficult, as it basically hard codes it to fade to that exact yellow color. I have altered the code to allow you to fade from and to whatever colors you want. It can even work on multiple different palette colors individually!
 
+*Thanks to katieix for the inspiration!*
+
 ## The Code
 Find the `UpdateLegendaryMarkingColor` function at the bottom of the src/title_screen.c file. Replace the entire function with this:
 
