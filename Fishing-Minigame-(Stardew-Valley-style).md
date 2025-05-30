@@ -76,6 +76,32 @@ As you can see, each of the three item pools is the exact same size, just with d
 
 There is a constant (`TREASURE_ITEM_COMMON_WEIGHT`) that determines how likely it is that the treasure item will be chosen from the first half of the current pool, meaning the possible items will be limited to the more common ones. The default is set to `50`, which means the rarer items in the pool will only be available 50% of the time. This is meant to make the rare items that much more difficult to obtain. You can set this value to `0` to disable this functionality.
 
+## Ability Effects
+In the vanilla game, fish are easier to reel in during the dots game if the first Pokemon in the player's party has the ability Sticky Hold or Suction Cups. In the spirit of that functionality, I have created a system that allows custom minigame effects based on the ability of the player's first Pokemon.  
+In the include/fishing_game_ability_effects.h file, you can add entries to the `sAbilityEffects` array that define what effects you want tied to what abilities. I have already included effects for both Sticky Hold and Suction Cups. You'll notice that there are two entries for each ability. This is because these abilities have been set up to have two effects each, one effect per entry. You can define up to three effects per ability; any more than that will be ignored.  
+To see how the system works, let's look at the Sticky Hold entries as an example:
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/images/fishing_minigame/ability_effects_example.png)
+
+* `.ability`: This is what ability you want this effect to be used for. In this case, `ABILITY_STICKY_HOLD`.
+* `.happensWhen`: This allows you to define under what circumstances the effect triggers during the game. The first Sticky Hold ability has `FG_HAPPENS_WHEN_FISH_INSIDE_BAR`, which means this effect will only occur while the fish is within the bounds of the fishing bar. The second effect has `FG_HAPPENS_ALWAYS`, which makes the effect happen at all times during the minigame.
+* `.effectType`: This is what kind of effect you want to use for this entry. The first Sticky Hold entry has `FG_EFFECT_FISH_SPEED`, which means this effect will alter how fast the fish will travel during movements.
+* `.operand`: This is what mathematical operand you want to use for the modification of the effect. The first Sticky Hold entry has `FG_SUBTRACT` which means the fish's speed will be subtracted by the amount specified in the `.effectAmount` value.
+* `.effectAmount`: This is the value that will be applied to the effect type using the specified operand.
+* `.hasMoreEffects`: This tells the code whether there are more effect entries further down the list for this ability. The first entry for Sticky Hold has this as `TRUE` because there is another entry for Sticky Hold after it. The second entry has `FALSE` because it is the last entry for Sticky Hold in the array.
+
+To really hammer home the concept, here is how the two Sticky Hold effects would work, written out in plain English:
+
+*Only when the fish is within the fishing bar, the fish's movement speed value will be subtracted by 2.*  
+*For this minigame, the size of the fishing bar will be increased by 8 (pixels).*
+
+The list of possible values for `.happensWhen`, `.effectType`, and `.operand` can be found in the enums in the same file, below `sAbilityEffects`.  
+The number used for `.effectAmount` **MUST** be a whole number (no decimals).  
+Do not put new entries above the `{0},` at the very top of the array.  
+The `FG_EFFECT_BAR_SIZE` and `FG_EFFECT_SCORE_START` effects can only be used with `FG_HAPPENS_ALWAYS`.  
+An empty template has been included near the top of the array for your convenience.  
+You can make custom effects for as many different abilities as you like. Get creative with it!
+
 ## Configs and Customization
 Configs are defined in include/config/fishing_game.h. These are already documented in the file itself, so I won't list everything here. I'll just give a brief overview of some of the more noteworthy ones:
 * `FG_MINIGAME_ON_SEPARATE_SCREEN`: This can set the minigame to be played on a separate screen instead of in the overworld. The game does this automatically (regardless of the config) if the minigame assets could not be loaded in the overworld due to sprite/palette limits.
