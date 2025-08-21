@@ -50,17 +50,17 @@ Then, you will go to ***src/map_preview_screen.c*** and add a new section in the
   * `MPS_TYPE_FADE_IN` will fade the map preview into the new map (see the [gif at the top of this page](#mps-fade-in-gif) for example).
   * `MPS_TYPE_CAVE` will perform the warp animation for entering a cave at the end of the map preview, before the map is loaded in.
 <details>
-    <summary><i>MPS_BASIC example</i></summary>
+    <summary><i>MPS_TYPE_BASIC example</i></summary>
 
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_basic.gif)
 </details>
 <details>
-    <summary><i>MPS_FADE_IN example</i></summary>
+    <summary><i>MPS_TYPE_FADE_IN example</i></summary>
 
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_fade.gif)
 </details>
 <details>
-    <summary><i>MPS_CAVE example</i></summary>
+    <summary><i>MPS_TYPE_CAVE example</i></summary>
 
 >   ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/create_a_map_preview/ruins_of_alph_cave.gif)
 </details>
