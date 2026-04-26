@@ -116,6 +116,7 @@ Configs are defined in include/config/fishing_game.h. These are already document
 * `FG_PREVENT_FAILURE_IN_DOTS_GAME`: This determines whether the player is allowed to fail the vanilla minigame before the new minigame.
 * `FG_VAGUE_FISH_FOR_OBSCURED`: If this is set to `TRUE` or if the Pokémon icon could not be properly loaded, the icon will be the vague fish sprite:  
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/vague_fish.gif)
+* `FG_FLAG_FIRST_TIME_TUTORIAL`: Replace the `0` with a flag in order to display a description of how the game works the first time it starts.
 
 Easily changed constants can be found at the top of the include/fishing_game.h file. I mentioned some of them in the section on random treasures, but there are constants for every aspect of the minigame. You can change how fast the score increases or decreases, change the size of the fishing bar for each rod type, change the width of the fish/treasure hitboxes, and more! Each constant is documented with comments in the file itself.
 
